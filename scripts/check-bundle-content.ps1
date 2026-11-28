@@ -13,8 +13,11 @@
 #   pwsh -NoProfile -File scripts/check-bundle-content.ps1           # check (CI)
 #   pwsh -NoProfile -File scripts/check-bundle-content.ps1 -Write    # record after a build
 #
+# -Write refuses to record changed inputs while the bundle file is unchanged.
+# Limit: the check cannot tell a rebuilt bundle from any other changed file.
+#
 # Exit 0: the bundle and the inputs match the manifest (or -Write recorded them).
-# Exit 1: a mismatch, a missing manifest or a missing input.
+# Exit 1: a mismatch, a refused -Write, a missing manifest or a missing input.
 param(
     [string]$Root = (Split-Path -Parent $PSScriptRoot),
     [string]$Bundle = 'bundle/WindowsMcp.exe',
@@ -94,6 +97,13 @@ $recordSha = Get-RecordSha256 -Record $record
 $bundleSha = Get-Sha256Text -Bytes ([IO.File]::ReadAllBytes($bundlePath))
 
 if ($Write) {
+    # Refuse to record a source change against the same bundle file. The bundle must be rebuilt first.
+    if (Test-Path -LiteralPath $manifestPath -PathType Leaf) {
+        $prior = Get-Content -LiteralPath $manifestPath -Raw | ConvertFrom-Json
+        if ($prior.inputsSha256 -ne $recordSha -and $prior.bundleSha256 -eq $bundleSha) {
+            Stop-Check "the source changed but the bundle is the same file ($bundleSha). Rebuild the bundle first, then run -Write."
+        }
+    }
     $manifestObj = [ordered]@{
         bundle       = $Bundle.Replace('\', '/')
         bundleSha256 = $bundleSha

@@ -40,11 +40,12 @@ function Copy-Tree {
 }
 
 function Invoke-Check {
-    param([string]$Root)
+    param([string]$Root, [switch]$Write)
     # Windows PowerShell turns native stderr into error records. Lift Stop for the call only.
     $previous = $ErrorActionPreference
     $ErrorActionPreference = 'Continue'
-    try { $output = & $host_exe -NoProfile -File $Check -Root $Root 2>&1 | Out-String }
+    $mode = @(); if ($Write) { $mode = @('-Write') }
+    try { $output = & $host_exe -NoProfile -File $Check -Root $Root @mode 2>&1 | Out-String }
     finally { $ErrorActionPreference = $previous }
     return [pscustomobject]@{ Code = $LASTEXITCODE; Output = $output.Trim() }
 }
@@ -111,6 +112,36 @@ try {
     $nomanifest = Copy-Tree 'no-manifest'
     Remove-Item -LiteralPath (Join-Path $nomanifest 'bundle/WindowsMcp.manifest.json')
     Assert-Case 'missing manifest fails' 1 '-Write' (Invoke-Check $nomanifest)
+
+    # Case 7: -Write refuses a source change when the bundle is the same file.
+    $stale = Copy-Tree 'write-stale'
+    $stalecs = Get-ChildItem -LiteralPath (Join-Path $stale 'src') -Recurse -Filter Program.cs | Select-Object -First 1
+    Add-OneByte $stalecs.FullName
+    $before = Get-Content -LiteralPath (Join-Path $stale 'bundle/WindowsMcp.manifest.json') -Raw
+    Assert-Case '-Write refuses a source change with the same bundle' 1 'rebuild' (Invoke-Check $stale -Write)
+    $after = Get-Content -LiteralPath (Join-Path $stale 'bundle/WindowsMcp.manifest.json') -Raw
+    if ($before -eq $after) { $script:passed++; Write-Output 'PASS: refused -Write leaves the manifest unchanged' }
+    else { $script:failed++; Write-Output 'FAIL: refused -Write changed the manifest' }
+
+    # Case 8: -Write records a source change once the bundle changed too.
+    $rebuilt = Copy-Tree 'write-rebuilt'
+    $rcs = Get-ChildItem -LiteralPath (Join-Path $rebuilt 'src') -Recurse -Filter Program.cs | Select-Object -First 1
+    Add-OneByte $rcs.FullName
+    $rexe = Join-Path $rebuilt 'bundle/WindowsMcp.exe'
+    $rbytes = [IO.File]::ReadAllBytes($rexe)
+    $rbytes[1000] = [byte]($rbytes[1000] -bxor 1)
+    [IO.File]::WriteAllBytes($rexe, $rbytes)
+    Assert-Case '-Write records a source and bundle change' 0 'recorded' (Invoke-Check $rebuilt -Write)
+    Assert-Case 'check passes after a recorded rebuild' 0 '' (Invoke-Check $rebuilt)
+
+    # Case 9: -Write with nothing changed is allowed and idempotent.
+    $idem = Copy-Tree 'write-idempotent'
+    Assert-Case '-Write with no change is allowed' 0 'recorded' (Invoke-Check $idem -Write)
+
+    # Case 10: first record with no manifest is allowed.
+    $first = Copy-Tree 'write-first'
+    Remove-Item -LiteralPath (Join-Path $first 'bundle/WindowsMcp.manifest.json')
+    Assert-Case 'first -Write with no manifest is allowed' 0 'recorded' (Invoke-Check $first -Write)
 }
 finally {
     if (Test-Path -LiteralPath $work) { Remove-Item -LiteralPath $work -Recurse -Force }
