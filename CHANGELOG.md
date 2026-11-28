@@ -1,3 +1,24 @@
+## [Unreleased]
+
+### Added
+
+- A bundle content check. `scripts/check-bundle-content.ps1` records the SHA-256 of
+  `bundle/WindowsMcp.exe` and of 125 source inputs (the files under `src/` except `bin` and `obj`,
+  `Directory.Build.props` and `global.json`) in `bundle/WindowsMcp.manifest.json`. A run without
+  `-Write` recomputes both hashes and fails with the names of the changed inputs. CI runs it on the
+  Windows job, after `scripts/test-check-bundle-content.ps1`, which proves that a one-byte change to
+  a source file, to a new source file or to the bundle, and a missing manifest, each fail the check.
+  A CRLF copy of the sources passes. `-Write` refuses to record changed sources while the bundle file
+  is unchanged, so a stale bundle cannot be recorded without a rebuild. The check cannot tell a
+  rebuilt bundle from any other changed file.
+- What the check does not prove: that the bundle came from those inputs. The build is not
+  byte-reproducible here. The committed exe embeds .NET runtime 9.0.22; a build with SDK 9.0.321
+  embeds 9.0.23. A build also differs when the same source sits in another folder. Matching the
+  committed bytes needs a pinned SDK and runtime, a locked package set and a rebuilt bundle. That is
+  an owner decision. The manifest was recorded from the committed bundle, so it asserts that the
+  bundle came from the source at this commit. The release process did this, and this change did not
+  verify it.
+
 ## [0.7.7] - 2026-10-30
 
 ### Changed
