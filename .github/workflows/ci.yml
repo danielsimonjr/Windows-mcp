@@ -29,3 +29,10 @@ jobs:
       # (foreground app / screen capture) that a hosted runner's service session lacks.
       # This is the repo's documented headless-safe subset.
       - run: dotnet test Windows-mcp.sln --no-build -c Release --filter "Category!=UIAutomation" --verbosity normal
+      # The committed bundle must be recorded from the current source. The check
+      # recomputes the bundle and input hashes and compares them with the manifest.
+      # Its self-test proves that a one-byte change fails the check.
+      - name: Bundle check self-test
+        run: pwsh -NoProfile -File scripts/test-check-bundle-content.ps1
+      - name: Bundle content check
+        run: pwsh -NoProfile -File scripts/check-bundle-content.ps1
