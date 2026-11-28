@@ -8,7 +8,9 @@
   `-Write` recomputes both hashes and fails with the names of the changed inputs. CI runs it on the
   Windows job, after `scripts/test-check-bundle-content.ps1`, which proves that a one-byte change to
   a source file, to a new source file or to the bundle, and a missing manifest, each fail the check.
-  A CRLF copy of the sources passes.
+  A CRLF copy of the sources passes. `-Write` refuses to record changed sources while the bundle file
+  is unchanged, so a stale bundle cannot be recorded without a rebuild. The check cannot tell a
+  rebuilt bundle from any other changed file.
 - What the check does not prove: that the bundle came from those inputs. The build is not
   byte-reproducible here. The committed exe embeds .NET runtime 9.0.22; a build with SDK 9.0.321
   embeds 9.0.23. A build also differs when the same source sits in another folder. Matching the

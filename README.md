@@ -25,7 +25,9 @@ on the target machine).
 
 The plugin runs the committed `bundle/WindowsMcp.exe`. After you copy a new build
 there, record it with `pwsh -NoProfile -File scripts/check-bundle-content.ps1 -Write`.
-CI checks the recorded hashes against the bundle and the sources.
+CI checks the recorded hashes against the bundle and the sources. `-Write` refuses to record
+changed sources while the bundle file is unchanged. The check cannot tell a rebuilt bundle from
+any other changed file.
 
 Requires the .NET 9 SDK for building. End users only need Windows 10 1703+
 (for per-monitor DPI awareness V2) and System PowerShell (always present on
