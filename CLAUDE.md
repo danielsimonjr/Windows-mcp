@@ -73,6 +73,9 @@ before believing a deploy landed (`Get-CimInstance Win32_Process -Filter "Name='
    -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true`.
 2. Copy `dist/WindowsMcp.exe` over the **committed** `bundle/WindowsMcp.exe` (it is git-tracked;
    a plain `git add bundle/WindowsMcp.exe` works — it is not gitignored).
+   Then record it: `pwsh -NoProfile -File scripts/check-bundle-content.ps1 -Write`, and commit
+   `bundle/WindowsMcp.manifest.json` with the exe. CI fails until the manifest matches the bundle
+   and the sources.
 3. Bump the version in **both** `.claude-plugin/plugin.json` **and** the `windows-mcp` entry in
    `~/Github/skills/.claude-plugin/marketplace.json` (an unchanged marketplace version
    short-circuits `/plugin marketplace update`, so the re-clone never happens).
