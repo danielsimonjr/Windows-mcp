@@ -250,3 +250,21 @@ Windows-MCP exposes **63 MCP tools** across 18 tool classes:
 4. **AI Agent Development**: Enable LLM agents to fully control Windows applications
 5. **RPA (Robotic Process Automation)**: Business process automation through AI
 6. **System Administration**: AI-assisted process, service, and registry management
+
+## Verification
+
+The table holds `repo-tools map` metrics. The gate compares each row with a fresh parse.
+Regenerate: `repo-tools map . --out=<dir>` · Check: `repo-tools check . --docs=docs/architecture`
+
+| Claim | Value | Source |
+|---|---|---|
+| totalSourceFiles | 190 | repo-tools map |
+| runtimeCircularDeps | 0 | repo-tools map |
+
+The figures below come from a direct search of the source code, not from a `repo-tools map` metric.
+The gate does not check them. Count them again when you change the tools or the services.
+
+- MCP tools: 63. Count: `[McpServerTool,` and `[McpServerTool]` attributes in `src/`.
+- Tool classes: 18. Count: `[McpServerToolType` attributes in `src/`; 18 files in `src/WindowsMcp/Tools/`.
+- Service interfaces: 35 files `I*.cs` in `src/WindowsMcp.Abstractions/`.
+- Singletons: 35 `AddSingleton` calls in `src/WindowsMcp/Program.cs`.

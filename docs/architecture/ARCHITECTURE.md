@@ -173,12 +173,12 @@ public interface IInputService
 
 ### 4. Service Implementation Layer
 
-All 24 services are registered as **singletons** in `Program.cs`:
+All 35 services are registered as **singletons** in `Program.cs`:
 
 ```csharp
 builder.Services.AddSingleton<IInputService, InputService>();
 builder.Services.AddSingleton<IScreenshotService, ScreenshotService>();
-// ... (24 services total)
+// ... (35 services total)
 ```
 
 Services contain all business logic and directly call Windows APIs through platform packages. They are constructed once at host startup and shared across all tool invocations.
@@ -248,9 +248,9 @@ Every service method is `async Task<T>` or `async Task`. No blocking calls on to
 Windows-mcp.sln
 ├── src/
 │   ├── WindowsMcp/                        ← Main project
-│   │   ├── WindowsMcp.csproj              (targets net9.0-windows10.0.22621)
+│   │   ├── WindowsMcp.csproj              (targets net9.0-windows10.0.19041.0)
 │   │   ├── Program.cs                     (host + DI wiring)
-│   │   ├── Tools/                         (15 tool classes)
+│   │   ├── Tools/                         (18 tool classes)
 │   │   │   ├── InputTools.cs
 │   │   │   ├── UIAutomationTools.cs
 │   │   │   ├── FileTools.cs
@@ -265,7 +265,7 @@ Windows-mcp.sln
 │   │   │   ├── DiskTools.cs
 │   │   │   ├── StorageTools.cs
 │   │   │   └── StartupTools.cs
-│   │   └── Services/                      (32 service implementations)
+│   │   └── Services/                      (41 files)
 │   │       ├── InputService.cs
 │   │       ├── UIAutomationService.cs
 │   │       └── ...
@@ -273,8 +273,8 @@ Windows-mcp.sln
 │       ├── WindowsMcp.Abstractions.csproj
 │       ├── IInputService.cs
 │       ├── IUIAutomationService.cs
-│       ├── ... (20 interfaces)
-│       └── Models/                        (10 DTO files)
+│       ├── ... (35 interfaces)
+│       └── Models/                        (21 DTO files)
 │           ├── InputModels.cs
 │           └── ...
 └── docs/
@@ -301,3 +301,27 @@ The `Program.cs` static `Main` returns `Task<int>`. The host runs until the MCP 
 4. **Web SSRF** — private IPs blocked at resolve + connect time; redirects re-validated; DNS fail-closed; 30s/10 MB caps
 5. **DPI-aware coordinates** — `SetProcessDpiAwarenessContext` ensures coordinates are in physical pixels, preventing misclicks on HiDPI displays
 6. **Async-isolated services** — services are never shared across concurrent requests; the MCP SDK serializes tool calls
+
+## Verification
+
+The table holds `repo-tools map` metrics. The gate compares each row with a fresh parse.
+Regenerate: `repo-tools map . --out=<dir>` · Check: `repo-tools check . --docs=docs/architecture`
+
+| Claim | Value | Source |
+|---|---|---|
+| totalSourceFiles | 190 | repo-tools map |
+| totalLinesOfCode | 13995 | repo-tools map |
+| totalExports | 253 | repo-tools map |
+| totalModules | 2 | repo-tools map |
+| runtimeCircularDeps | 0 | repo-tools map |
+| typeOnlyCircularDeps | 0 | repo-tools map |
+
+The figures below come from a direct search of the source code, not from a `repo-tools map` metric.
+The gate does not check them. Count them again when you change the tools or the services.
+
+- MCP tools: 63. Count: `[McpServerTool,` and `[McpServerTool]` attributes in `src/`.
+- Tool classes: 18. Count: `[McpServerToolType` attributes in `src/`; 18 files in `src/WindowsMcp/Tools/`.
+- Service interfaces: 35 files `I*.cs` in `src/WindowsMcp.Abstractions/`.
+- Singletons: 35 `AddSingleton` calls in `src/WindowsMcp/Program.cs`.
+- Files in `src/WindowsMcp/Services/`: 41. Files in `src/WindowsMcp.Abstractions/Models/`: 21.
+- Target framework: `net9.0-windows10.0.19041.0` in `src/WindowsMcp/WindowsMcp.csproj`.

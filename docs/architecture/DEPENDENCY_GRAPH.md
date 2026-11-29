@@ -1,6 +1,10 @@
-# unknown - Dependency Graph
+<!-- repo-map:no-verification -->
+<!-- GENERATED FILE -- do not edit by hand.
+     Regenerate with `repo-tools map`. -->
 
-**Version**: 0.0.0 | **Last Updated**: 2026-07-08
+# wm - Dependency Graph
+
+**Version**: unknown
 
 This document provides a comprehensive dependency graph of all files, components, imports, functions, and variables in the codebase.
 
@@ -9,117 +13,265 @@ This document provides a comprehensive dependency graph of all files, components
 ## Table of Contents
 
 1. [Overview](#overview)
-2. [Entry Dependencies](#entry-dependencies)
-3. [Services Dependencies](#services-dependencies)
-4. [Tools Dependencies](#tools-dependencies)
-5. [Abstractions Dependencies](#abstractions-dependencies)
-6. [Models Dependencies](#models-dependencies)
-7. [Dependency Matrix](#dependency-matrix)
-8. [Circular Dependency Analysis](#circular-dependency-analysis)
-9. [Visual Dependency Graph](#visual-dependency-graph)
-10. [Summary Statistics](#summary-statistics)
+2. [Package Dependencies](#package-dependencies)
+3. [WindowsMcp Dependencies](#windowsmcp-dependencies)
+4. [WindowsMcp.Abstractions Dependencies](#windowsmcp-abstractions-dependencies)
+5. [Dependency Matrix](#dependency-matrix)
+6. [Circular Dependency Analysis](#circular-dependency-analysis)
+7. [Visual Dependency Graph](#visual-dependency-graph)
+8. [Summary Statistics](#summary-statistics)
 
 ---
 
+<a id="overview"></a>
 ## Overview
 
 The codebase is organized into the following modules:
 
-- **entry**: 4 files
-- **services**: 33 files
-- **tools**: 15 files
-- **abstractions**: 32 files
-- **models**: 17 files
+- **WindowsMcp**: 64 files
+- **WindowsMcp.Abstractions**: 56 files
 
 ---
 
-## Entry Dependencies
+<a id="windowsmcp-dependencies"></a>
+
+## WindowsMcp Dependencies
 
 ### `src/WindowsMcp/Program.cs` - Program.cs module
 
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `Microsoft` | `Microsoft.Extensions.DependencyInjection, Microsoft.Extensions.Hosting, Microsoft.Extensions.Logging` |
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `Microsoft.Extensions.DependencyInjection` | `` |
+| `Microsoft.Extensions.Hosting` | `` |
+| `Microsoft.Extensions.Logging` | `` |
+| `ModelContextProtocol.Protocol` | `` |
+| `ModelContextProtocol.Server` | `` |
+| `Windows.Win32` | `` |
+| `Windows.Win32.UI.HiDpi` | `` |
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+| `WindowsMcp.Services` | `` | Import |
+
+---
+
+### `src/WindowsMcp/Services/AudioService.cs` - AudioService.cs module
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `Windows` | `Windows` |
+| `System.Runtime.InteropServices` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Services` | `WindowsMcp.Services` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `Program`
 
 ---
 
-### `src/WindowsMcp/Startup/CommandTarget.cs` - <summary>
-
-**Exports:**
-- Classes: `CommandTarget`
-
----
-
-### `src/WindowsMcp/Startup/StartupApproval.cs` - <summary>
-
-**Exports:**
-- Classes: `StartupApproval`
-
----
-
-### `src/WindowsMcp/Startup/StartupReportRenderer.cs` - <summary>
+### `src/WindowsMcp/Services/AuthenticodeInspector.cs` - AuthenticodeInspector.cs module
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Runtime.InteropServices` | `` |
+| `System.Security.Cryptography.X509Certificates` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `StartupReportRenderer`
-
----
-
-## Services Dependencies
-
-### `src/WindowsMcp/Services/AudioService.cs` - TODO(v0.3.0): swap to NAudio/AudioDeviceCmdlets for accurate get/set
-
-**Internal Dependencies:**
-| File | Imports | Type |
-|------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
-
-**Exports:**
-- Classes: `AudioService`
-
----
-
-### `src/WindowsMcp/Services/AuthenticodeInspector.cs` - <summary>
-
-**Node.js Built-in Dependencies:**
-| Module | Import |
-|--------|--------|
-| `System` | `System` |
-
-**Internal Dependencies:**
-| File | Imports | Type |
-|------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
-
-**Exports:**
-- Classes: `AuthenticodeInspector`
 
 ---
 
@@ -128,16 +280,69 @@ The codebase is organized into the following modules:
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Security.Cryptography.X509Certificates` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `CertStoreService`
 
 ---
 
@@ -146,10 +351,52 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `ClipboardService`
+
+---
+
+### `src/WindowsMcp/Services/ComHandlerResolver.cs` - ComHandlerResolver.cs module
+
+**External Dependencies:**
+| Package | Import |
+|---------|--------|
+| `Microsoft.Win32` | `` |
 
 ---
 
@@ -158,16 +405,69 @@ The codebase is organized into the following modules:
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `DiskService`
 
 ---
 
@@ -176,16 +476,69 @@ The codebase is organized into the following modules:
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Collections.Generic` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `DriverService`
 
 ---
 
@@ -194,10 +547,43 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `EnvService`
 
 ---
 
@@ -206,16 +592,100 @@ The codebase is organized into the following modules:
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Diagnostics` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `EventLogService`
+
+---
+
+### `src/WindowsMcp/Services/EventRingBuffer.cs` - EventRingBuffer.cs module
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+
+**Exports:**
 
 ---
 
@@ -224,16 +694,70 @@ The codebase is organized into the following modules:
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Collections.Generic` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `FileStreamService`
 
 ---
 
@@ -242,16 +766,70 @@ The codebase is organized into the following modules:
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.IO.Compression` | `` |
+| `System.Text` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `FileSystemService`
 
 ---
 
@@ -260,57 +838,286 @@ The codebase is organized into the following modules:
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `FirewallService`
 
 ---
 
-### `src/WindowsMcp/Services/InputService.cs` - Disambiguate: H.InputSimulator also exposes a WindowsInput.MouseButton enum.
+### `src/WindowsMcp/Services/InputService.cs` - InputService.cs module
 
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `WindowsInput` | `WindowsInput` |
-
-**Node.js Built-in Dependencies:**
-| Module | Import |
-|--------|--------|
-| `Windows` | `Windows` |
+| `Windows.Win32` | `` |
+| `Windows.Win32.UI.WindowsAndMessaging` | `` |
+| `WindowsInput` | `` |
+| `WindowsMcp.Abstractions.Models.MouseButton` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `InputService`
 
 ---
 
-### `src/WindowsMcp/Services/LspEnumerator.cs` - <summary>
+### `src/WindowsMcp/Services/IntegrityService.cs` - IntegrityService.cs module
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Security.Cryptography` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `LspEnumerator`
+
+---
+
+### `src/WindowsMcp/Services/LspEnumerator.cs` - LspEnumerator.cs module
+
+**Node.js Built-in Dependencies:**
+| Module | Import |
+|--------|--------|
+| `System.Runtime.InteropServices` | `` |
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+
+**Exports:**
 
 ---
 
@@ -319,21 +1126,77 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `Microsoft` | `Microsoft.Extensions.Logging` |
+| `Microsoft.Extensions.Logging` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Net` | `` |
+| `System.Net.NetworkInformation` | `` |
+| `System.Net.Sockets` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `NetworkService`
 
 ---
 
@@ -342,47 +1205,184 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `NotificationService`
 
 ---
 
 ### `src/WindowsMcp/Services/OcrService.cs` - OcrService.cs module
 
+**External Dependencies:**
+| Package | Import |
+|---------|--------|
+| `Windows.Graphics.Imaging` | `` |
+| `Windows.Media.Ocr` | `` |
+| `Windows.Storage.Streams` | `` |
+
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
-| `Windows` | `Windows` |
+| `System.Runtime.InteropServices.WindowsRuntime` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `OcrService`
+
+---
+
+### `src/WindowsMcp/Services/PathPolicy.cs` - PathPolicy.cs module
 
 ---
 
 ### `src/WindowsMcp/Services/PowerService.cs` - PowerService.cs module
 
+**External Dependencies:**
+| Package | Import |
+|---------|--------|
+| `Windows.Win32` | `` |
+| `Windows.Win32.Foundation` | `` |
+| `Windows.Win32.Security` | `` |
+| `Windows.Win32.System.Shutdown` | `` |
+
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
-| `Windows` | `Windows` |
+| `System.ComponentModel` | `` |
+| `System.Runtime.InteropServices` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `PowerService`
 
 ---
 
@@ -391,38 +1391,113 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `Microsoft` | `Microsoft.Extensions.Logging` |
+| `Microsoft.Extensions.Logging` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Net` | `` |
+| `System.Text.RegularExpressions` | `` |
+| `System.Diagnostics` | `` |
+| `System.Text` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `PowerShellService`
 
 ---
 
-### `src/WindowsMcp/Services/ProcessLineage.cs` - <summary>Typed projection of a Win32_Process row (parse boundary handles CIM_DATETIME).</summary>
+### `src/WindowsMcp/Services/ProcessLineage.cs` - ProcessLineage.cs module
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Management` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `ProcessLineage`
 
 ---
 
@@ -431,34 +1506,145 @@ The codebase is organized into the following modules:
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Collections.Generic` | `` |
+| `System.Diagnostics` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `ProcessService`
+
+---
+
+### `src/WindowsMcp/Services/RegistryPolicy.cs` - RegistryPolicy.cs module
 
 ---
 
 ### `src/WindowsMcp/Services/RegistryService.cs` - RegistryService.cs module
 
-**Node.js Built-in Dependencies:**
-| Module | Import |
-|--------|--------|
-| `Microsoft` | `Microsoft` |
+**External Dependencies:**
+| Package | Import |
+|---------|--------|
+| `Microsoft.Win32` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `RegistryService`
 
 ---
 
@@ -467,16 +1653,69 @@ The codebase is organized into the following modules:
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Collections.Generic` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `ReliabilityService`
 
 ---
 
@@ -485,22 +1724,77 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `SkiaSharp` | `SkiaSharp` |
+| `SkiaSharp` | `` |
+| `Windows.Win32` | `` |
+| `Windows.Win32.UI.WindowsAndMessaging` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
-| `Windows` | `Windows` |
+| `System.Drawing` | `` |
+| `System.Drawing.Imaging` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `ScreenshotService`
 
 ---
 
@@ -509,16 +1803,69 @@ The codebase is organized into the following modules:
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `SecurityService`
 
 ---
 
@@ -527,111 +1874,568 @@ The codebase is organized into the following modules:
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ServiceProcess` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `ServiceControlService`
 
 ---
 
-### `src/WindowsMcp/Services/ShortcutResolver.cs` - <summary>
+### `src/WindowsMcp/Services/ShortcutResolver.cs` - ShortcutResolver.cs module
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Runtime.InteropServices` | `` |
+| `System.Text` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `ShortcutResolver`
 
 ---
 
-### `src/WindowsMcp/Services/StartupReportService.cs` - <summary>
+### `src/WindowsMcp/Services/StartupReportService.cs` - StartupReportService.cs module
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Net.NetworkInformation` | `` |
+| `System.Net.Sockets` | `` |
+| `System.Runtime.InteropServices` | `` |
+| `System.Security.Principal` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
-| `WindowsMcp.Startup` | `WindowsMcp.Startup` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Startup` | `` | Import |
+| `WindowsMcp.Startup` | `` | Import |
+| `WindowsMcp.Startup` | `` | Import |
 
 **Exports:**
-- Classes: `StartupReportService`
 
 ---
 
-### `src/WindowsMcp/Services/StorageService.cs` - <summary>
+### `src/WindowsMcp/Services/StorageService.cs` - StorageService.cs module
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Text.Json` | `` |
+| `System.Text.Json.Serialization` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `StorageService`
 
 ---
 
-### `src/WindowsMcp/Services/TaskSchedulerService.cs` - Suppress ambiguous-reference: TaskScheduler library exports 'Task' which clashes with
+### `src/WindowsMcp/Services/TaskSchedulerService.cs` - TaskSchedulerService.cs module
 
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `Microsoft` | `Microsoft.Win32.TaskScheduler` |
-
-**Internal Dependencies:**
-| File | Imports | Type |
-|------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
-
-**Exports:**
-- Classes: `TaskSchedulerService`
-
----
-
-### `src/WindowsMcp/Services/UIAutomationService.cs` - TODO (v0.3.0): Element cache (_elementCache) is unbounded by design in v0.2.0.
-
-**External Dependencies:**
-| Package | Import |
-|---------|--------|
-| `FlaUI` | `FlaUI.Core.AutomationElements, FlaUI.Core.Definitions, FlaUI.UIA3` |
+| `Microsoft.Win32.TaskScheduler.Task` | `` |
+| `Microsoft.Win32.TaskScheduler` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Threading.Tasks.Task` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `UIAutomationService`
+
+---
+
+### `src/WindowsMcp/Services/UIAutomationService.cs` - UIAutomationService.cs module
+
+**External Dependencies:**
+| Package | Import |
+|---------|--------|
+| `FlaUI.Core.AutomationElements` | `` |
+| `FlaUI.Core.Definitions` | `` |
+| `FlaUI.UIA3` | `` |
+
+**Node.js Built-in Dependencies:**
+| Module | Import |
+|--------|--------|
+| `System.Collections.Concurrent` | `` |
+| `System.Runtime.InteropServices` | `` |
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+
+**Exports:**
+
+---
+
+### `src/WindowsMcp/Services/UsnService.cs` - UsnService.cs module
+
+**External Dependencies:**
+| Package | Import |
+|---------|--------|
+| `Microsoft.Win32.SafeHandles` | `` |
+
+**Node.js Built-in Dependencies:**
+| Module | Import |
+|--------|--------|
+| `System.Runtime.InteropServices` | `` |
+| `System.Text` | `` |
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+
+**Exports:**
+
+---
+
+### `src/WindowsMcp/Services/WatchService.cs` - WatchService.cs module
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+
+**Exports:**
 
 ---
 
@@ -640,40 +2444,160 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `Microsoft` | `Microsoft.Extensions.Logging` |
+| `Microsoft.Extensions.Logging` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Net` | `` |
+| `System.Net.Sockets` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `WebService`
+
+---
+
+### `src/WindowsMcp/Services/WindowMatcher.cs` - WindowMatcher.cs module
+
+**Exports:**
 
 ---
 
 ### `src/WindowsMcp/Services/WindowService.cs` - WindowService.cs module
 
+**External Dependencies:**
+| Package | Import |
+|---------|--------|
+| `Windows.Win32` | `` |
+| `Windows.Win32.Foundation` | `` |
+| `Windows.Win32.Graphics.Gdi` | `` |
+| `Windows.Win32.UI.WindowsAndMessaging` | `` |
+
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
-| `Windows` | `Windows` |
+| `System.Diagnostics` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `WindowService`
 
 ---
 
@@ -682,40 +2606,157 @@ The codebase is organized into the following modules:
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.Management` | `` |
+| `System.Text.RegularExpressions` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `WmiService`
 
 ---
 
-## Tools Dependencies
+### `src/WindowsMcp/Startup/CommandTarget.cs` - CommandTarget.cs module
+
+**Exports:**
+
+---
+
+### `src/WindowsMcp/Startup/StartupApproval.cs` - StartupApproval.cs module
+
+**Exports:**
+
+---
+
+### `src/WindowsMcp/Startup/StartupReportRenderer.cs` - StartupReportRenderer.cs module
+
+**Node.js Built-in Dependencies:**
+| Module | Import |
+|--------|--------|
+| `System.Text` | `` |
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+
+**Exports:**
+
+---
+
+### `src/WindowsMcp/ToolErrors.cs` - ToolErrors.cs module
+
+---
 
 ### `src/WindowsMcp/Tools/DiskTools.cs` - DiskTools.cs module
 
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `DiskTools`
-- Functions: `DiskInspect`
 
 ---
 
@@ -724,21 +2765,54 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `FileTools`
-- Functions: `FileSearch`, `FileManage`, `FileDialog`, `FileRead`, `FileWrite`, `FileHash`, `FileStreams`, `FileInfo`, `Archive`
 
 ---
 
@@ -747,22 +2821,131 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `InputTools`
-- Functions: `Click`, `Drag`, `Hover`, `Type`, `Key`, `Shortcut`, `Scroll`, `Clipboard`
+
+---
+
+### `src/WindowsMcp/Tools/IntegrityTools.cs` - IntegrityTools.cs module
+
+**External Dependencies:**
+| Package | Import |
+|---------|--------|
+| `ModelContextProtocol.Server` | `` |
+
+**Node.js Built-in Dependencies:**
+| Module | Import |
+|--------|--------|
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+
+**Exports:**
 
 ---
 
@@ -771,21 +2954,54 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `NetworkTools`
-- Functions: `Network`, `Firewall`
 
 ---
 
@@ -794,21 +3010,54 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `ProcessTools`
-- Functions: `Process`, `ProcessInspect`, `StartProcess`, `Service`, `ScheduledTask`, `EventLog`
 
 ---
 
@@ -817,21 +3066,54 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `RegistryTools`
-- Functions: `RegistryGet`, `RegistrySet`
 
 ---
 
@@ -840,22 +3122,75 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `ScreenTools`
-- Functions: `Screenshot`, `Ocr`
 
 ---
 
@@ -864,21 +3199,54 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `SecurityTools`
-- Functions: `VerifySignature`, `DefenderStatus`, `CertStore`
 
 ---
 
@@ -887,21 +3255,54 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `ShellTools`
-- Functions: `Powershell`
 
 ---
 
@@ -910,22 +3311,57 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Startup` | `WindowsMcp.Startup` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Startup` | `` | Import |
+| `WindowsMcp.Startup` | `` | Import |
+| `WindowsMcp.Startup` | `` | Import |
 
 **Exports:**
-- Classes: `StartupTools`
-- Functions: `StartupReport`
 
 ---
 
@@ -934,21 +3370,55 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
+| `System.Text.RegularExpressions` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `StorageTools`
-- Functions: `StorageHealth`
 
 ---
 
@@ -957,21 +3427,54 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `SystemTools`
-- Functions: `SystemInfo`, `Audio`, `Notification`, `SecurityAudit`, `Reliability`, `DriverList`, `WmiQuery`, `Env`, `PowerAction`
 
 ---
 
@@ -980,22 +3483,187 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Classes: `UIAutomationTools`
-- Functions: `GetState`, `FindElement`, `GetElement`, `GetText`, `AssertElement`, `InteractElement`, `GetTable`, `WaitFor`
+
+---
+
+### `src/WindowsMcp/Tools/UsnTools.cs` - UsnTools.cs module
+
+**External Dependencies:**
+| Package | Import |
+|---------|--------|
+| `ModelContextProtocol.Server` | `` |
+
+**Node.js Built-in Dependencies:**
+| Module | Import |
+|--------|--------|
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+
+**Exports:**
+
+---
+
+### `src/WindowsMcp/Tools/WatchTools.cs` - WatchTools.cs module
+
+**External Dependencies:**
+| Package | Import |
+|---------|--------|
+| `ModelContextProtocol.Server` | `` |
+
+**Node.js Built-in Dependencies:**
+| Module | Import |
+|--------|--------|
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+
+**Exports:**
 
 ---
 
@@ -1004,21 +3672,54 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `WebTools`
-- Functions: `Scrape`, `HttpRequest`
 
 ---
 
@@ -1027,43 +3728,95 @@ The codebase is organized into the following modules:
 **External Dependencies:**
 | Package | Import |
 |---------|--------|
-| `ModelContextProtocol` | `ModelContextProtocol.Server` |
+| `ModelContextProtocol.Server` | `` |
 
 **Node.js Built-in Dependencies:**
 | Module | Import |
 |--------|--------|
-| `System` | `System` |
+| `System.ComponentModel` | `` |
+| `System.Text.Json` | `` |
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions` | `WindowsMcp.Abstractions` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
+| `WindowsMcp.Abstractions` | `` | Import |
 
 **Exports:**
-- Classes: `WindowTools`
-- Functions: `Window`, `SwitchToWindow`, `Launch`, `Focus`, `MultiMonitor`
 
 ---
 
-## Abstractions Dependencies
+<a id="windowsmcp-abstractions-dependencies"></a>
 
-### `src/WindowsMcp.Abstractions/IAudioService.cs` - Get the current playback volume level (0-100) and muted state.
+## WindowsMcp.Abstractions Dependencies
+
+### `src/WindowsMcp.Abstractions/IAudioService.cs` - IAudioService.cs module
 
 **Exports:**
-- Classes: `AudioState`
-- Interfaces: `IAudioService`
 
 ---
 
-### `src/WindowsMcp.Abstractions/IAuthenticodeInspector.cs` - <summary>
+### `src/WindowsMcp.Abstractions/IAuthenticodeInspector.cs` - IAuthenticodeInspector.cs module
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IAuthenticodeInspector`
 
 ---
 
@@ -1072,17 +3825,35 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `ICertStoreService`
 
 ---
 
 ### `src/WindowsMcp.Abstractions/IClipboardService.cs` - IClipboardService.cs module
 
 **Exports:**
-- Interfaces: `IClipboardService`
 
 ---
 
@@ -1091,10 +3862,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IDiskService`
 
 ---
 
@@ -1103,17 +3893,35 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IDriverService`
 
 ---
 
 ### `src/WindowsMcp.Abstractions/IEnvService.cs` - IEnvService.cs module
 
 **Exports:**
-- Interfaces: `IEnvService`
 
 ---
 
@@ -1122,10 +3930,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IEventLogService`
 
 ---
 
@@ -1134,10 +3961,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IFileStreamService`
 
 ---
 
@@ -1146,10 +3992,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IFileSystemService`
 
 ---
 
@@ -1158,10 +4023,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IFirewallService`
 
 ---
 
@@ -1170,22 +4054,91 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IInputService`
 
 ---
 
-### `src/WindowsMcp.Abstractions/ILspEnumerator.cs` - <summary>
+### `src/WindowsMcp.Abstractions/IIntegrityService.cs` - IIntegrityService.cs module
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `ILspEnumerator`
+
+---
+
+### `src/WindowsMcp.Abstractions/ILspEnumerator.cs` - ILspEnumerator.cs module
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+
+**Exports:**
 
 ---
 
@@ -1194,17 +4147,35 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `INetworkService`
 
 ---
 
 ### `src/WindowsMcp.Abstractions/INotificationService.cs` - INotificationService.cs module
 
 **Exports:**
-- Interfaces: `INotificationService`
 
 ---
 
@@ -1213,17 +4184,35 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IOcrService`
 
 ---
 
 ### `src/WindowsMcp.Abstractions/IPowerService.cs` - IPowerService.cs module
 
 **Exports:**
-- Interfaces: `IPowerService`
 
 ---
 
@@ -1232,10 +4221,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IPowerShellService`
 
 ---
 
@@ -1244,10 +4252,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IProcessService`
 
 ---
 
@@ -1256,10 +4283,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IRegistryService`
 
 ---
 
@@ -1268,10 +4314,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IReliabilityService`
 
 ---
 
@@ -1280,10 +4345,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IScreenshotService`
 
 ---
 
@@ -1292,10 +4376,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `ISecurityService`
 
 ---
 
@@ -1304,41 +4407,97 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IServiceControlService`
 
 ---
 
-### `src/WindowsMcp.Abstractions/IShortcutResolver.cs` - <summary>
+### `src/WindowsMcp.Abstractions/IShortcutResolver.cs` - IShortcutResolver.cs module
 
 **Exports:**
-- Interfaces: `IShortcutResolver`
 
 ---
 
-### `src/WindowsMcp.Abstractions/IStartupReportService.cs` - <summary>
+### `src/WindowsMcp.Abstractions/IStartupReportService.cs` - IStartupReportService.cs module
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IStartupReportService`
 
 ---
 
-### `src/WindowsMcp.Abstractions/IStorageService.cs` - Diagnose disk/volume health from the storage stack (metadata-first, hang-safe).
+### `src/WindowsMcp.Abstractions/IStorageService.cs` - IStorageService.cs module
 
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IStorageService`
 
 ---
 
@@ -1347,10 +4506,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `ITaskSchedulerService`
 
 ---
 
@@ -1359,10 +4537,91 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IUIAutomationService`
+
+---
+
+### `src/WindowsMcp.Abstractions/IUsnService.cs` - IUsnService.cs module
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+
+**Exports:**
+
+---
+
+### `src/WindowsMcp.Abstractions/IWatchService.cs` - IWatchService.cs module
+
+**Internal Dependencies:**
+| File | Imports | Type |
+|------|---------|------|
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+
+**Exports:**
 
 ---
 
@@ -1371,10 +4630,29 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IWebService`
 
 ---
 
@@ -1383,258 +4661,347 @@ The codebase is organized into the following modules:
 **Internal Dependencies:**
 | File | Imports | Type |
 |------|---------|------|
-| `WindowsMcp.Abstractions.Models` | `WindowsMcp.Abstractions.Models` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
+| `WindowsMcp.Abstractions.Models` | `` | Import |
 
 **Exports:**
-- Interfaces: `IWindowService`
 
 ---
 
 ### `src/WindowsMcp.Abstractions/IWmiService.cs` - IWmiService.cs module
 
 **Exports:**
-- Interfaces: `IWmiService`
 
 ---
-
-## Models Dependencies
 
 ### `src/WindowsMcp.Abstractions/Models/DiskDtos.cs` - DiskDtos.cs module
 
 **Exports:**
-- Classes: `DiskUsageEntry`, `FileTypeEntry`, `StaleFileEntry`, `ReclaimableSpace`
 
 ---
 
-### `src/WindowsMcp.Abstractions/Models/DriverDtos.cs` - <summary>
+### `src/WindowsMcp.Abstractions/Models/DriverDtos.cs` - DriverDtos.cs module
 
 **Exports:**
-- Classes: `DriverInfo`
 
 ---
 
-### `src/WindowsMcp.Abstractions/Models/FileSystemDtos.cs` - <summary>An NTFS alternate data stream (e.g. <c>:Zone.Identifier:$DATA</c>).</summary>
+### `src/WindowsMcp.Abstractions/Models/FileSystemDtos.cs` - FileSystemDtos.cs module
 
 **Exports:**
-- Classes: `AlternateStreamInfo`, `FileStreamsDto`, `FileInfoDto`, `FileSearchHit`, `RegistryValueDto`, `ServiceDto`, `EventLogEntryDto`, `ScheduledTaskDto`, `ScheduledTaskDetailDto`
 
 ---
 
-### `src/WindowsMcp.Abstractions/Models/FirewallDtos.cs` - <summary>A Windows Firewall rule (enabled-state, direction, and action rendered as strings).</summary>
+### `src/WindowsMcp.Abstractions/Models/FirewallDtos.cs` - FirewallDtos.cs module
 
 **Exports:**
-- Classes: `FirewallRuleDto`
 
 ---
 
 ### `src/WindowsMcp.Abstractions/Models/InputDtos.cs` - InputDtos.cs module
 
 **Exports:**
-- Classes: `ClickResult`, `DragResult`, `TypeResult`
-- Enums: `MouseButton`
+
+---
+
+### `src/WindowsMcp.Abstractions/Models/IntegrityDtos.cs` - IntegrityDtos.cs module
+
+**Exports:**
 
 ---
 
 ### `src/WindowsMcp.Abstractions/Models/NetworkDtos.cs` - NetworkDtos.cs module
 
 **Exports:**
-- Classes: `NetworkAdapterDto`, `PortInfoDto`, `PingResult`, `WifiInfoDto`
 
 ---
 
 ### `src/WindowsMcp.Abstractions/Models/PowerShellDtos.cs` - PowerShellDtos.cs module
 
 **Exports:**
-- Classes: `PSResult`
 
 ---
 
-### `src/WindowsMcp.Abstractions/Models/ProcessDtos.cs` - <summary>A DLL/module loaded into a process.</summary>
+### `src/WindowsMcp.Abstractions/Models/ProcessDtos.cs` - ProcessDtos.cs module
 
 **Exports:**
-- Classes: `ProcessDto`, `ModuleInfo`, `ProcessDetailDto`, `ProcessLineageDto`, `ProcessGroupDto`
 
 ---
 
-### `src/WindowsMcp.Abstractions/Models/ReliabilityDtos.cs` - <summary>A crash minidump file in C:\Windows\Minidump.</summary>
+### `src/WindowsMcp.Abstractions/Models/ReliabilityDtos.cs` - ReliabilityDtos.cs module
 
 **Exports:**
-- Classes: `MinidumpInfo`, `ReliabilityRecord`, `ReliabilityReport`
 
 ---
 
 ### `src/WindowsMcp.Abstractions/Models/ScreenDtos.cs` - ScreenDtos.cs module
 
 **Exports:**
-- Classes: `ScreenRegion`, `ScreenshotResult`
-- Enums: `ImageFormat`
 
 ---
 
-### `src/WindowsMcp.Abstractions/Models/SecurityDtos.cs` - <summary>
+### `src/WindowsMcp.Abstractions/Models/SecurityDtos.cs` - SecurityDtos.cs module
 
 **Exports:**
-- Classes: `AuthenticodeInfo`, `LspProviderDto`, `SecurityAuditDto`, `CertInfoDto`, `DefenderStatusDto`
 
 ---
 
-### `src/WindowsMcp.Abstractions/Models/StartupReportDtos.cs` - <summary>Aggregated boot/persistence report (the HiJackThis-style snapshot).</summary>
+### `src/WindowsMcp.Abstractions/Models/StartupReportDtos.cs` - StartupReportDtos.cs module
 
 **Exports:**
-- Classes: `StartupReportDto`, `StartupHeader`, `ProcessEntry`, `RunEntry`, `StartupFolderEntry`, `StartupTaskEntry`, `StartupServiceEntry`, `HostsEntry`, `DnsEntry`, `LspProviderEntry`, `ShellExtensionEntry`, `ControlPanelAppletEntry`, `AccessibilityToolEntry`, `IfeoEntry`, `WinlogonHookEntry`, `AppInitDllEntry`, `ActiveSetupEntry`, `BrowserProxyEntry`, `TrustedZoneEntry`
 
 ---
 
-### `src/WindowsMcp.Abstractions/Models/StorageDtos.cs` - <summary>Top-level storage-health report. Empty arrays + a Notes entry signal a degraded probe.</summary>
+### `src/WindowsMcp.Abstractions/Models/StorageDtos.cs` - StorageDtos.cs module
 
 **Exports:**
-- Classes: `StorageHealthReport`, `PhysicalDiskInfo`, `ReliabilityInfo`, `DiskInfo`, `VolumeInfo`, `DiskEventInfo`
 
 ---
 
 ### `src/WindowsMcp.Abstractions/Models/SystemDtos.cs` - SystemDtos.cs module
 
 **Exports:**
-- Classes: `WmiResultDto`
 
 ---
 
 ### `src/WindowsMcp.Abstractions/Models/UIAutomationDtos.cs` - UIAutomationDtos.cs module
 
 **Exports:**
-- Classes: `ElementInfo`, `Bounds`, `ElementTree`, `FindElementResult`, `TableData`
-- Enums: `FindKind`
+
+---
+
+### `src/WindowsMcp.Abstractions/Models/UsnDtos.cs` - UsnDtos.cs module
+
+**Exports:**
+
+---
+
+### `src/WindowsMcp.Abstractions/Models/WatchDtos.cs` - WatchDtos.cs module
+
+**Exports:**
 
 ---
 
 ### `src/WindowsMcp.Abstractions/Models/WebDtos.cs` - WebDtos.cs module
 
 **Exports:**
-- Classes: `HttpResponseDto`
 
 ---
 
 ### `src/WindowsMcp.Abstractions/Models/WindowDtos.cs` - WindowDtos.cs module
 
 **Exports:**
-- Classes: `WindowAction`, `MonitorInfo`
 
 ---
 
+### `src/WindowsMcp.Abstractions/Models/WindowFocusResult.cs` - WindowFocusResult.cs module
+
+**Exports:**
+
+---
+
+<a id="dependency-matrix"></a>
 ## Dependency Matrix
 
 ### File Import/Export Matrix
 
 | File | Imports From | Exports To |
 |------|--------------|------------|
-| `Program.cs` | 2 files | 0 files |
-| `AudioService.cs` | 2 files | 1 files |
-| `AuthenticodeInspector.cs` | 2 files | 1 files |
-| `CertStoreService.cs` | 2 files | 1 files |
-| `ClipboardService.cs` | 1 files | 1 files |
-| `DiskService.cs` | 2 files | 1 files |
-| `DriverService.cs` | 2 files | 1 files |
-| `EnvService.cs` | 1 files | 1 files |
-| `EventLogService.cs` | 2 files | 1 files |
-| `FileStreamService.cs` | 2 files | 1 files |
-| `FileSystemService.cs` | 2 files | 1 files |
-| `FirewallService.cs` | 2 files | 1 files |
-| `InputService.cs` | 2 files | 1 files |
-| `LspEnumerator.cs` | 2 files | 1 files |
-| `NetworkService.cs` | 2 files | 1 files |
-| `NotificationService.cs` | 1 files | 1 files |
-| `OcrService.cs` | 2 files | 1 files |
-| `PowerService.cs` | 1 files | 1 files |
-| `PowerShellService.cs` | 2 files | 1 files |
-| `ProcessLineage.cs` | 1 files | 1 files |
-| `ProcessService.cs` | 2 files | 1 files |
-| `RegistryService.cs` | 2 files | 1 files |
-| `ReliabilityService.cs` | 2 files | 1 files |
-| `ScreenshotService.cs` | 2 files | 1 files |
-| `SecurityService.cs` | 2 files | 1 files |
-| `ServiceControlService.cs` | 2 files | 1 files |
-| `ShortcutResolver.cs` | 1 files | 1 files |
-| `StartupReportService.cs` | 3 files | 1 files |
-| `StorageService.cs` | 2 files | 1 files |
-| `TaskSchedulerService.cs` | 2 files | 1 files |
+| `src/WindowsMcp.Abstractions/Models/DiskDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/DriverDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/FileSystemDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/FirewallDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/InputDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/IntegrityDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/NetworkDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/PowerShellDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/ProcessDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/ReliabilityDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/ScreenDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/SecurityDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/StartupReportDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/StorageDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/SystemDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/UIAutomationDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/UsnDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/WatchDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/WebDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/WindowDtos.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/Models/WindowFocusResult.cs` | 0 files | 63 files |
+| `src/WindowsMcp.Abstractions/IAuthenticodeInspector.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/ICertStoreService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IDiskService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IDriverService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IEventLogService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IFileStreamService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IFileSystemService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IFirewallService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IInputService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IIntegrityService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/ILspEnumerator.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/INetworkService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IOcrService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IPowerShellService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IProcessService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IRegistryService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IReliabilityService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/IScreenshotService.cs` | 1 file | 54 files |
+| `src/WindowsMcp.Abstractions/ISecurityService.cs` | 1 file | 54 files |
 
 ---
 
+<a id="circular-dependency-analysis"></a>
 ## Circular Dependency Analysis
 
 **No circular dependencies detected.**
 ---
 
+<a id="visual-dependency-graph"></a>
 ## Visual Dependency Graph
 
 ```mermaid
 graph TD
-    subgraph Entry
+    subgraph WindowsMcp
         N0[Program.cs]
-        N1[CommandTarget.cs]
-        N2[StartupApproval.cs]
-        N3[StartupReportRenderer.cs]
+        N1[AudioService.cs]
+        N2[AuthenticodeInspector.cs]
+        N3[CertStoreService.cs]
+        N4[ClipboardService.cs]
+        N5[ComHandlerResolver.cs]
+        N6[DiskService.cs]
+        N7[DriverService.cs]
+        N8[EnvService.cs]
+        N9[EventLogService.cs]
+        N10[...54 more]
     end
 
-    subgraph Services
-        N4[AudioService.cs]
-        N5[AuthenticodeInspector.cs]
-        N6[CertStoreService.cs]
-        N7[ClipboardService.cs]
-        N8[DiskService.cs]
-        N9[...28 more]
+    subgraph WindowsMcp.Abstractions
+        N11[IAudioService.cs]
+        N12[IAuthenticodeInspector.cs]
+        N13[ICertStoreService.cs]
+        N14[IClipboardService.cs]
+        N15[IDiskService.cs]
+        N16[IDriverService.cs]
+        N17[IEnvService.cs]
+        N18[IEventLogService.cs]
+        N19[IFileStreamService.cs]
+        N20[IFileSystemService.cs]
+        N21[...46 more]
     end
 
-    subgraph Tools
-        N10[DiskTools.cs]
-        N11[FileTools.cs]
-        N12[InputTools.cs]
-        N13[NetworkTools.cs]
-        N14[ProcessTools.cs]
-        N15[...10 more]
-    end
-
-    subgraph Abstractions
-        N16[IAudioService.cs]
-        N17[IAuthenticodeInspector.cs]
-        N18[ICertStoreService.cs]
-        N19[IClipboardService.cs]
-        N20[IDiskService.cs]
-        N21[...27 more]
-    end
-
-    subgraph Models
-        N22[DiskDtos.cs]
-        N23[DriverDtos.cs]
-        N24[FileSystemDtos.cs]
-        N25[FirewallDtos.cs]
-        N26[InputDtos.cs]
-        N27[...12 more]
-    end
-
+    N0 --> N11
+    N0 --> N12
+    N0 --> N13
+    N0 --> N14
+    N0 --> N15
+    N0 --> N16
+    N0 --> N17
+    N0 --> N18
+    N0 --> N19
+    N0 --> N20
+    N0 --> N1
+    N0 --> N2
+    N0 --> N3
+    N0 --> N4
+    N0 --> N5
+    N0 --> N6
+    N0 --> N7
+    N0 --> N8
+    N0 --> N9
+    N1 --> N11
+    N1 --> N12
+    N1 --> N13
+    N1 --> N14
+    N1 --> N15
+    N1 --> N16
+    N1 --> N17
+    N1 --> N18
+    N1 --> N19
+    N1 --> N20
+    N2 --> N11
+    N2 --> N12
+    N2 --> N13
+    N2 --> N14
+    N2 --> N15
+    N2 --> N16
+    N2 --> N17
+    N2 --> N18
+    N2 --> N19
+    N2 --> N20
+    N3 --> N11
+    N3 --> N12
+    N3 --> N13
+    N3 --> N14
+    N3 --> N15
+    N3 --> N16
+    N3 --> N17
+    N3 --> N18
+    N3 --> N19
+    N3 --> N20
+    N4 --> N11
+    N4 --> N12
+    N4 --> N13
+    N4 --> N14
+    N4 --> N15
+    N4 --> N16
+    N4 --> N17
+    N4 --> N18
+    N4 --> N19
+    N4 --> N20
+    N6 --> N11
+    N6 --> N12
+    N6 --> N13
+    N6 --> N14
+    N6 --> N15
+    N6 --> N16
+    N6 --> N17
+    N6 --> N18
+    N6 --> N19
+    N6 --> N20
+    N7 --> N11
+    N7 --> N12
+    N7 --> N13
+    N7 --> N14
+    N7 --> N15
+    N7 --> N16
 ```
 
 ---
 
+<a id="summary-statistics"></a>
 ## Summary Statistics
 
 | Category | Count |
 |----------|-------|
-| Total Source Files | 101 |
-| Total Modules | 5 |
-| Total Lines of Code | 6448 |
-| Total Exports | 220 |
-| Total Re-exports | 0 |
-| Total Classes | 125 |
-| Total Interfaces | 32 |
-| Total Functions | 60 |
-| Total Type Guards | 0 |
-| Total Enums | 3 |
+| Total Source Files | 190 |
+| Subsystems | 2 |
+| Total Lines of Code | 13995 |
+| Total Exports | 253 |
 | Type-only Imports | 0 |
-| Runtime Circular Deps | 0 |
-| Type-only Circular Deps | 0 |
+| Runtime Cyclic Components | 0 |
+| Type-only Cyclic Components | 0 |
+| Files in Runtime Cycles | 0 |
+| Files in Type-only Cycles | 0 |
 
 ---
 
-*Last Updated*: 2026-07-08
-*Version*: 0.0.0
+*Version*: unknown
