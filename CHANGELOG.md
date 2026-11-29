@@ -1,5 +1,11 @@
 ## [Unreleased]
 
+### Changed
+
+- The `version-bump` skill describes the C# release: the version in `Directory.Build.props` and
+  `.claude-plugin/plugin.json`, the rebuilt and recorded bundle, and the marketplace entry. It
+  described a Python release to PyPI.
+
 ### Added
 
 - A bundle content check. `scripts/check-bundle-content.ps1` records the SHA-256 of
