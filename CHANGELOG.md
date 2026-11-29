@@ -2,6 +2,10 @@
 
 ### Changed
 
+- The architecture documents have a `## Verification` section. `repo-tools check . --docs=docs/architecture`
+  passes (12 claims in 4 documents). `repo-tools map` 2.8.0 now writes the generated reports; they replace the
+  output of `tools/create-dependency-graph` from 2026-07-08. ARCHITECTURE.md and DATAFLOW.md give the true counts:
+  35 services, 18 tool classes, 35 interfaces, 21 DTO files, target framework `net9.0-windows10.0.19041.0`.
 - The `version-bump` skill describes the C# release: the version in `Directory.Build.props` and
   `.claude-plugin/plugin.json`, the rebuilt and recorded bundle, and the marketplace entry. It
   described a Python release to PyPI.

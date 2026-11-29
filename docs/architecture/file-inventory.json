@@ -1,0 +1,1357 @@
+{
+  "totalFiles": 190,
+  "byDisposition": {
+    "reachable": 100,
+    "build-entry": 1,
+    "test-only": 19,
+    "orphan": 0,
+    "test": 70,
+    "tool": 0,
+    "config": 0,
+    "bench": 0,
+    "example": 0
+  },
+  "byArea": {
+    "src": 120,
+    "tests": 70
+  },
+  "byPackage": {
+    "WindowsMcp.Abstractions": 56,
+    "WindowsMcp": 64,
+    "WindowsMcp.Tests": 70
+  },
+  "files": [
+    {
+      "file": "src/WindowsMcp.Abstractions/IAudioService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 17
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IAuthenticodeInspector.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 18
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/ICertStoreService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 12
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IClipboardService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 7
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IDiskService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 18
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IDriverService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 9
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IEnvService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 8
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IEventLogService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 8
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IFileStreamService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 9
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IFileSystemService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 20
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IFirewallService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 15
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IInputService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 14
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IIntegrityService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 23
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/ILspEnumerator.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 12
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/INetworkService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 12
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/INotificationService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 6
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IOcrService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 8
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IPowerService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 6
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IPowerShellService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 8
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IProcessService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 26
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IRegistryService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 22
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IReliabilityService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 9
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IScreenshotService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 7
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/ISecurityService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 15
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IServiceControlService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 12
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IShortcutResolver.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 10
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IStartupReportService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 16
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IStorageService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 18
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/ITaskSchedulerService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 20
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IUIAutomationService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 16
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IUsnService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 18
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IWatchService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 24
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IWebService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 9
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IWindowService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 11
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/IWmiService.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 6
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/DiskDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 9
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/DriverDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 13
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/FileSystemDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 42
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/FirewallDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 4
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/InputDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 7
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/IntegrityDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 15
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/NetworkDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 6
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/PowerShellDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 8
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/ProcessDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 34
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/ReliabilityDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 13
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/ScreenDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 5
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/SecurityDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 57
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/StartupReportDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 87
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/StorageDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 60
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/SystemDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 3
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/UIAutomationDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 22
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/UsnDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 10
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/WatchDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 7
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/WebDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 3
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/WindowDtos.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 4
+    },
+    {
+      "file": "src/WindowsMcp.Abstractions/Models/WindowFocusResult.cs",
+      "package": "WindowsMcp.Abstractions",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 18
+    },
+    {
+      "file": "src/WindowsMcp/Program.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "build-entry",
+      "loc": 153
+    },
+    {
+      "file": "src/WindowsMcp/Services/AudioService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 125
+    },
+    {
+      "file": "src/WindowsMcp/Services/AuthenticodeInspector.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 268
+    },
+    {
+      "file": "src/WindowsMcp/Services/CertStoreService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 40
+    },
+    {
+      "file": "src/WindowsMcp/Services/ClipboardService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 18
+    },
+    {
+      "file": "src/WindowsMcp/Services/ComHandlerResolver.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 19
+    },
+    {
+      "file": "src/WindowsMcp/Services/DiskService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 106
+    },
+    {
+      "file": "src/WindowsMcp/Services/DriverService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 31
+    },
+    {
+      "file": "src/WindowsMcp/Services/EnvService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 32
+    },
+    {
+      "file": "src/WindowsMcp/Services/EventLogService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 29
+    },
+    {
+      "file": "src/WindowsMcp/Services/EventRingBuffer.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 49
+    },
+    {
+      "file": "src/WindowsMcp/Services/FileStreamService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 54
+    },
+    {
+      "file": "src/WindowsMcp/Services/FileSystemService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 231
+    },
+    {
+      "file": "src/WindowsMcp/Services/FirewallService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 66
+    },
+    {
+      "file": "src/WindowsMcp/Services/InputService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 160
+    },
+    {
+      "file": "src/WindowsMcp/Services/IntegrityService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 155
+    },
+    {
+      "file": "src/WindowsMcp/Services/LspEnumerator.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 99
+    },
+    {
+      "file": "src/WindowsMcp/Services/NetworkService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 133
+    },
+    {
+      "file": "src/WindowsMcp/Services/NotificationService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 37
+    },
+    {
+      "file": "src/WindowsMcp/Services/OcrService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 33
+    },
+    {
+      "file": "src/WindowsMcp/Services/PathPolicy.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 24
+    },
+    {
+      "file": "src/WindowsMcp/Services/PowerService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 91
+    },
+    {
+      "file": "src/WindowsMcp/Services/PowerShellService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 289
+    },
+    {
+      "file": "src/WindowsMcp/Services/ProcessLineage.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 134
+    },
+    {
+      "file": "src/WindowsMcp/Services/ProcessService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 250
+    },
+    {
+      "file": "src/WindowsMcp/Services/RegistryPolicy.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 32
+    },
+    {
+      "file": "src/WindowsMcp/Services/RegistryService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 89
+    },
+    {
+      "file": "src/WindowsMcp/Services/ReliabilityService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 53
+    },
+    {
+      "file": "src/WindowsMcp/Services/ScreenshotService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 55
+    },
+    {
+      "file": "src/WindowsMcp/Services/SecurityService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 82
+    },
+    {
+      "file": "src/WindowsMcp/Services/ServiceControlService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 51
+    },
+    {
+      "file": "src/WindowsMcp/Services/ShortcutResolver.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 56
+    },
+    {
+      "file": "src/WindowsMcp/Services/StartupReportService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 606
+    },
+    {
+      "file": "src/WindowsMcp/Services/StorageService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 233
+    },
+    {
+      "file": "src/WindowsMcp/Services/TaskSchedulerService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 121
+    },
+    {
+      "file": "src/WindowsMcp/Services/UIAutomationService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 384
+    },
+    {
+      "file": "src/WindowsMcp/Services/UsnService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 156
+    },
+    {
+      "file": "src/WindowsMcp/Services/WatchService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 112
+    },
+    {
+      "file": "src/WindowsMcp/Services/WebService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 260
+    },
+    {
+      "file": "src/WindowsMcp/Services/WindowMatcher.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 80
+    },
+    {
+      "file": "src/WindowsMcp/Services/WindowService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 289
+    },
+    {
+      "file": "src/WindowsMcp/Services/WmiService.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 73
+    },
+    {
+      "file": "src/WindowsMcp/Startup/CommandTarget.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 81
+    },
+    {
+      "file": "src/WindowsMcp/Startup/StartupApproval.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 12
+    },
+    {
+      "file": "src/WindowsMcp/Startup/StartupReportRenderer.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "reachable",
+      "loc": 203
+    },
+    {
+      "file": "src/WindowsMcp/ToolErrors.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 35
+    },
+    {
+      "file": "src/WindowsMcp/Tools/DiskTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 33
+    },
+    {
+      "file": "src/WindowsMcp/Tools/FileTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 167
+    },
+    {
+      "file": "src/WindowsMcp/Tools/InputTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 93
+    },
+    {
+      "file": "src/WindowsMcp/Tools/IntegrityTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 39
+    },
+    {
+      "file": "src/WindowsMcp/Tools/NetworkTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 96
+    },
+    {
+      "file": "src/WindowsMcp/Tools/ProcessTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 259
+    },
+    {
+      "file": "src/WindowsMcp/Tools/RegistryTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 42
+    },
+    {
+      "file": "src/WindowsMcp/Tools/ScreenTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 79
+    },
+    {
+      "file": "src/WindowsMcp/Tools/SecurityTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 58
+    },
+    {
+      "file": "src/WindowsMcp/Tools/ShellTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 32
+    },
+    {
+      "file": "src/WindowsMcp/Tools/StartupTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 42
+    },
+    {
+      "file": "src/WindowsMcp/Tools/StorageTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 39
+    },
+    {
+      "file": "src/WindowsMcp/Tools/SystemTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 225
+    },
+    {
+      "file": "src/WindowsMcp/Tools/UIAutomationTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 95
+    },
+    {
+      "file": "src/WindowsMcp/Tools/UsnTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 36
+    },
+    {
+      "file": "src/WindowsMcp/Tools/WatchTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 50
+    },
+    {
+      "file": "src/WindowsMcp/Tools/WebTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 45
+    },
+    {
+      "file": "src/WindowsMcp/Tools/WindowTools.cs",
+      "package": "WindowsMcp",
+      "area": "src",
+      "disposition": "test-only",
+      "loc": 70
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Fixtures/LocalHttpServerFixture.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 50
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Fixtures/Mcp20Protocol.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 15
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Fixtures/McpServerClientSession.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 73
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Fixtures/NotepadFixture.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 46
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Fixtures/RawMcpServerProcess.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 139
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Fixtures/TestRepo.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 40
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Protocol/Mcp20ProtocolTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 184
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/AudioServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 33
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/AuthenticodeInspectorTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 60
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/CertStoreServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 34
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/ClipboardServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 30
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/DiskServiceReclaimableIntegrationTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 61
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/DiskServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 119
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/DriverServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 57
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/EnvServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 28
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/EventLogServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 28
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/EventRingBufferTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 44
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/FileStreamServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 52
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/FileSystemServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 224
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/FirewallServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 66
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/InputServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 49
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/IntegrityServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 103
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/LoggingTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 86
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/LspEnumeratorTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 22
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/NetworkServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 129
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/NotificationServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 34
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/PathPolicyTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 36
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/PowerServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 17
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/PowerShellServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 226
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/ProcessLineageTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 202
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/ProcessServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 148
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/RegistryPolicyTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 28
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/RegistryServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 120
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/ReliabilityServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 65
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/ScreenshotServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 30
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/SecurityServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 103
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/ServerInfoTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 49
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/ServiceControlServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 25
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/ShortcutResolverTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 36
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/StartupReportServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 192
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/StorageServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 88
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/TaskSchedulerServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 65
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/ToolErrorsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 54
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/UIAutomationServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 57
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/UsnServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 105
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/WatchServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 77
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/WebServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 67
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Services/WmiServiceTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 46
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Startup/ReportFixtures.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 35
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Startup/StartupHelpersTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 158
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/DiskToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 78
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/FileToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 204
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/InputToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 135
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/IntegrityToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 62
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/NetworkToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 128
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/ProcessToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 290
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/RegistryToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 42
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/ScreenToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 58
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/SecurityToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 69
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/ShellToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 38
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/StartupToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 78
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/StorageToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 54
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/SystemToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 247
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/UIAutomationToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 135
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/UsnToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 48
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/WatchToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 82
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/WebToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 66
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/Tools/WindowToolsTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 134
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/UnitTest1.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 10
+    },
+    {
+      "file": "tests/WindowsMcp.Tests/WindowMatcherTests.cs",
+      "package": "WindowsMcp.Tests",
+      "area": "tests",
+      "disposition": "test",
+      "loc": 117
+    }
+  ],
+  "skippedLinks": [],
+  "warnings": []
+}

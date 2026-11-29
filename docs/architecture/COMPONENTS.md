@@ -479,3 +479,21 @@ v0.2.0 limitation — uses PowerShell + `SendKeys` as a backend:
 | `System.Diagnostics.EventLog` | latest | Windows Event Log querying |
 | `System.Drawing.Common` | latest | GDI+ image support (legacy compat) |
 | `System.Management` | latest | WMI query execution (`ManagementObjectSearcher`) |
+
+## Verification
+
+The table holds `repo-tools map` metrics. The gate compares each row with a fresh parse.
+Regenerate: `repo-tools map . --out=<dir>` · Check: `repo-tools check . --docs=docs/architecture`
+
+| Claim | Value | Source |
+|---|---|---|
+| totalSourceFiles | 190 | repo-tools map |
+| runtimeCircularDeps | 0 | repo-tools map |
+
+The figures below come from a direct search of the source code, not from a `repo-tools map` metric.
+The gate does not check them. Count them again when you change the tools or the services.
+
+- MCP tools: 63. Count: `[McpServerTool,` and `[McpServerTool]` attributes in `src/`.
+- Tool classes: 18. Count: `[McpServerToolType` attributes in `src/`; 18 files in `src/WindowsMcp/Tools/`.
+- Service interfaces: 35 files `I*.cs` in `src/WindowsMcp.Abstractions/`.
+- Singletons: 35 `AddSingleton` calls in `src/WindowsMcp/Program.cs`.

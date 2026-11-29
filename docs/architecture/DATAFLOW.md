@@ -326,7 +326,7 @@ Host.CreateApplicationBuilder(args)
         │
         ▼
 builder.Services.AddSingleton<IInputService, InputService>()
-  ...  (24 services)
+  ...  (35 services)
         │
         ▼
 builder.Services.AddMcpServer(...)
@@ -501,3 +501,19 @@ All tool methods return `Task<string>` where the string is either:
 | `InputService` type | Delay between keystrokes | Simulates human typing cadence |
 | `PowerShellService` | Async wait on process exit | No timeout enforced in v0.2.0 |
 | MCP SDK stdio | No artificial pauses — reads JSON-RPC frames continuously | Contrast: Python `pg.PAUSE = 1.0` |
+
+## Verification
+
+The table holds `repo-tools map` metrics. The gate compares each row with a fresh parse.
+Regenerate: `repo-tools map . --out=<dir>` · Check: `repo-tools check . --docs=docs/architecture`
+
+| Claim | Value | Source |
+|---|---|---|
+| runtimeCircularDeps | 0 | repo-tools map |
+| typeOnlyCircularDeps | 0 | repo-tools map |
+
+The figures below come from a direct search of the source code, not from a `repo-tools map` metric.
+The gate does not check them. Count them again when you change the tools or the services.
+
+- Service interfaces: 35 files `I*.cs` in `src/WindowsMcp.Abstractions/`.
+- Singletons: 35 `AddSingleton` calls in `src/WindowsMcp/Program.cs`.
