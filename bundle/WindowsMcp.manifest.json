@@ -1,7 +1,7 @@
 {
   "bundle": "bundle/WindowsMcp.exe",
-  "bundleSha256": "4a1987114abd4aad63ba5d22ff91868be018cb8762e0dac1c6599a3dce720dd5",
-  "inputsSha256": "ac84ef26a0e068f44f7e7897538d9df319f5be522af20200c30e1f686a13cbdb",
+  "bundleSha256": "81c71b384da23275d7038211e20bffab7244ac32bca2068804c06b5470268e2d",
+  "inputsSha256": "6654bce938099eb74273ee34828996c82781a4e8c2975cb5f7c129b963143f48",
   "inputs": {
     "Directory.Build.props": "20a6ebcde9c287656c67d56e2d016930e5a400634fb60cf498b14fe314da1d8d",
     "global.json": "724d946fb2a7e4682cfc64eca47f208d33f9ae1de1a9894f9aa953e31dad192a",
@@ -77,7 +77,7 @@
     "src/WindowsMcp/Services/FileStreamService.cs": "db85e2f7da777f61cf16ef7efc2d7b662b9641995d2676168998e81b33c2bb8b",
     "src/WindowsMcp/Services/FileSystemService.cs": "652f8d37df78ff5b12e39f98518f31a24f97a88e570f83ae680d4cd4ba88b5aa",
     "src/WindowsMcp/Services/FirewallService.cs": "5dba4abaeb4b546fcbe6edb840551a6fbfab03d8054ff61287f3890b5e7708b4",
-    "src/WindowsMcp/Services/InputService.cs": "bf3712f141565079ad1d9530eacc0233b72a9213ffbfeb53e0caf70022cb6243",
+    "src/WindowsMcp/Services/InputService.cs": "648ba18ecb986dfaaed198a29939fe7a64151201e668feb76ed5851827cf4415",
     "src/WindowsMcp/Services/IntegrityService.cs": "81ec352c8c247518091e83afb9210eebb62c3dcb3c6e93b720fef7fb55ad877f",
     "src/WindowsMcp/Services/LspEnumerator.cs": "513b12be9da54abfd738b4d5551b4fb64ffb6828cb342873a3982c037313f3fd",
     "src/WindowsMcp/Services/NetworkService.cs": "c8df57b5695a1cd83d85ec70f56440779e9daae36126890a8bb08d0a4f3e0788",
