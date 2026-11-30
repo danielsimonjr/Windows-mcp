@@ -12,11 +12,9 @@ updates:
       prefix: chore
     labels: [dependencies, dotnet]
 
-  # Node dev utilities under tools/ (create-dependency-graph, chunking, compress).
+  # Node dev utility under tools/ (create-dependency-graph).
   - package-ecosystem: npm
     directories:
-      - /tools/chunking-for-files
-      - /tools/compress-for-context
       - /tools/create-dependency-graph
     schedule:
       interval: weekly

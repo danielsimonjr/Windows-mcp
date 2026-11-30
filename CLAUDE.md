@@ -128,5 +128,5 @@ If `/mcp` times out at 30s on a fresh machine, add a Defender exclusion for the 
 
 ## Tooling under `tools/`
 
-Node-based dev utilities (`create-dependency-graph` supports C# via `--lang=csharp`,
-`chunking-for-files`, `compress-for-context`). Dependabot tracks their JS deps.
+Node-based dev utility `create-dependency-graph` (it supports C# via `--lang=csharp`).
+Dependabot tracks its JS deps. Use `repo-tools chunk` and `repo-tools compress` to split or compress files.
