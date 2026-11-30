@@ -2,6 +2,13 @@
 
 ### Changed
 
+- The `InputService` unit tests send no real input. `InputService` has a second constructor that takes an
+  `IKeyboardSimulator` and an `IMouseSimulator`. The unit tests pass Moq fakes that record the calls, and two
+  new tests model a refused SendInput: the call throws and reports no result. Before, two unit tests clicked at
+  (100,200) and typed `héllo` on the desktop of the machine that ran them, and failed in a session with no input
+  desktop. One real-input test remains. It runs only when `WINDOWS_MCP_REAL_INPUT=1`. The bundle is rebuilt and
+  recorded, because `src/` changed. The default constructor and the behaviour of the server are unchanged.
+
 - The architecture documents have a `## Verification` section. `repo-tools check . --docs=docs/architecture`
   passes (12 claims in 4 documents). `repo-tools map` 2.8.0 now writes the generated reports; they replace the
   output of `tools/create-dependency-graph` from 2026-07-08. ARCHITECTURE.md and DATAFLOW.md give the true counts:

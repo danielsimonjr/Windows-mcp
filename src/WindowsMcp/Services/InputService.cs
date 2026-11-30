@@ -11,7 +11,21 @@ namespace WindowsMcp.Services;
 
 public sealed class InputService : IInputService
 {
-    private readonly InputSimulator _sim = new();
+    private readonly InputSimulator _sim;
+
+    /// <summary>Send real input through SendInput.</summary>
+    public InputService() => _sim = new InputSimulator();
+
+    /// <summary>
+    /// Send input through <paramref name="keyboard"/> and <paramref name="mouse"/>. The real simulators call
+    /// SendInput and throw when the system refuses the input. A test passes fakes that record the calls.
+    /// </summary>
+    public InputService(IKeyboardSimulator keyboard, IMouseSimulator mouse)
+    {
+        ArgumentNullException.ThrowIfNull(keyboard);
+        ArgumentNullException.ThrowIfNull(mouse);
+        _sim = new InputSimulator(keyboard, mouse, new WindowsInputDeviceStateAdaptor());
+    }
 
     private static readonly Dictionary<string, VirtualKeyCode> KeyMap = new(StringComparer.OrdinalIgnoreCase)
     {
