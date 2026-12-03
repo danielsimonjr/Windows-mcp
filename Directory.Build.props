@@ -20,5 +20,7 @@
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
     <!-- The bundle is committed in the release commit, so a commit id embedded in the version can never equal a later build of that commit. -->
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <!-- Source Link and the revision queries put the commit id in the PDB. The PDB id feeds the exe bytes, so a rebuild in a clone of another commit would differ. -->
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
   </PropertyGroup>
 </Project>
