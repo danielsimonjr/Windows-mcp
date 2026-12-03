@@ -2,6 +2,8 @@
 
   <PropertyGroup>
     <TargetFramework>net9.0-windows10.0.19041.0</TargetFramework>
+    <!-- No package references: nothing to lock. The publish restore adds a build tool to this project (single-file publish), which a lock file would reject. -->
+    <RestorePackagesWithLockFile>false</RestorePackagesWithLockFile>
   </PropertyGroup>
 
 </Project>
