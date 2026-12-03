@@ -6,8 +6,8 @@
 #
 # What a pass proves: the bundle file is the one the manifest names, and the
 # source inputs are the ones the manifest names. What a pass does NOT prove: that
-# the bundle was built from those inputs, because the build is not byte-reproducible
-# across toolchains. See the CHANGELOG entry for the evidence.
+# the bundle was built from those inputs. The build is byte-reproducible only with the
+# pinned SDK; scripts/check-reproducible-build.ps1 proves it for one SDK.
 #
 # Usage:
 #   pwsh -NoProfile -File scripts/check-bundle-content.ps1           # check (CI)

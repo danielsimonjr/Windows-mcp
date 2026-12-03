@@ -41,6 +41,8 @@ dotnet test --filter "Category!=UIAutomation"   # headless-safe subset
 dotnet publish src/WindowsMcp -c Release -o dist -r win-x64 --self-contained `
     -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true
 # → dist/WindowsMcp.exe
+# The build is reproducible: flags are in Directory.Build.props, the SDK is pinned in global.json.
+# Prove it: pwsh -NoProfile -File scripts/check-reproducible-build.ps1
 ```
 
 - **`[Trait("Category","UIAutomation")]` tests need an interactive desktop** with the target

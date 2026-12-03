@@ -36,3 +36,7 @@ jobs:
         run: pwsh -NoProfile -File scripts/test-check-bundle-content.ps1
       - name: Bundle content check
         run: pwsh -NoProfile -File scripts/check-bundle-content.ps1
+      # The release build must give the same exe from any folder. The script builds
+      # the tracked files from two folders and compares the SHA-256 of the two exes.
+      - name: Reproducible build check
+        run: pwsh -NoProfile -File scripts/check-reproducible-build.ps1
