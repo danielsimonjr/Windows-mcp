@@ -1,5 +1,10 @@
 ## [Unreleased]
 
+### Changed
+
+- Remove machine and session names from comments, test fixtures, the security baseline sample and
+  one CHANGELOG entry. No behavior change.
+
 ## [0.7.8] - 2026-12-03
 
 ### Changed
@@ -40,7 +45,7 @@
   byte-reproducible here. The committed exe embeds .NET runtime 9.0.22; a build with SDK 9.0.321
   embeds 9.0.23. A build also differs when the same source sits in another folder. Matching the
   committed bytes needs a pinned SDK and runtime, a locked package set and a rebuilt bundle. That is
-  an owner decision. The manifest was recorded from the committed bundle, so it asserts that the
+  a maintainer decision. The manifest was recorded from the committed bundle, so it asserts that the
   bundle came from the source at this commit. The release process did this, and this change did not
   verify it.
 
@@ -261,7 +266,7 @@
     text instead of a wall of XML - strictly better than before the bug existed.
 
 - **`defender_status` returned an all-null security posture on any machine that had never
-  completed a full scan.** Found by the EVO-X2 agent, not here. `Get-MpComputerStatus` is projected
+  completed a full scan.** `Get-MpComputerStatus` is projected
   through calculated properties, and a scriptblock that emits NOTHING serialises as an empty
   OBJECT `{}` - not `null`. `{}` cannot bind to `DateTime?`, so deserialisation of the WHOLE
   `DefenderStatusDto` failed and every field came back null.

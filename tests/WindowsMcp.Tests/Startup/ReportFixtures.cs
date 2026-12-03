@@ -12,8 +12,8 @@ internal static class ReportFixtures
         StartupTaskEntry[]? tasks = null,
         string[]? errors = null) =>
         new(
-            header ?? new StartupHeader("ZBOOK", "Windows 11", true,
-                new DateTime(2026, 6, 7, 0, 0, 0, DateTimeKind.Utc), "Normal", "ZBOOK\\danie", null),
+            header ?? new StartupHeader("HOST", "Windows 11", true,
+                new DateTime(2026, 6, 7, 0, 0, 0, DateTimeKind.Utc), "Normal", "HOST\\user", null),
             processes ?? Array.Empty<ProcessEntry>(),
             run ?? Array.Empty<RunEntry>(),
             Array.Empty<StartupFolderEntry>(),

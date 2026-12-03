@@ -1,7 +1,7 @@
 {
   "captured_at": "2026-05-26T04:30Z (approx)",
   "captured_by": "Windows-mcp v0.2.0 via Claude Code MCP",
-  "host": "ZBOOK (Windows 11 Pro Insider Preview, build 26200)",
+  "host": "<host> (Windows 11 Pro Insider Preview, build 26200)",
   "privilege_level": "user (unelevated) — Security event log + Defender/BitLocker probes inaccessible",
 
   "adapters_summary": {

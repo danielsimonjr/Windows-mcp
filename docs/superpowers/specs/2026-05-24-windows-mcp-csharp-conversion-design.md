@@ -1,7 +1,7 @@
 # Windows-mcp Python → C# Conversion — Design Spec
 
 **Date:** 2026-05-24
-**Status:** Approved by user; ready for implementation plan
+**Status:** Approved; ready for implementation plan
 **Author:** Claude (Opus 4.7) + Daniel
 
 ## Goal

@@ -114,7 +114,7 @@ public class PowerShellServiceTests
         errors.Should().BeEquivalentTo(new[] { "plain failure line", "second line" });
     }
 
-    // REGRESSION (EVO-X2, 2026-08-23): defender_status returned every field null with
+    // REGRESSION (2026-08-23): defender_status returned every field null with
     // "The JSON value could not be converted ... Path: $.FullScanEndTime". Cause: a calculated
     // property whose scriptblock emits NOTHING serializes as an empty OBJECT {}, which cannot
     // convert to DateTime? and fails the entire DTO. The machine had simply never completed a
