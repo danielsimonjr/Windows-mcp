@@ -10,5 +10,10 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <LangVersion>latest</LangVersion>
     <NoWarn>$(NoWarn);CA1416</NoWarn>
+    <!-- Reproducible build: the same source gives the same bytes in any folder.
+         ContinuousIntegrationBuild makes the compiler output independent of the machine.
+         PathMap replaces the checkout folder in the PDB and in caller-info strings. -->
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <PathMap>$([MSBuild]::EnsureTrailingSlash('$(MSBuildThisFileDirectory)'))=/src/</PathMap>
   </PropertyGroup>
 </Project>

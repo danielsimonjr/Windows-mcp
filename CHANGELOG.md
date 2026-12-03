@@ -2,6 +2,12 @@
 
 ### Changed
 
+- The release build is reproducible. `Directory.Build.props` sets `ContinuousIntegrationBuild` and a `PathMap`
+  that maps the checkout folder to `/src/`. `global.json` pins SDK 9.0.321 with `rollForward: disable`.
+  `scripts/check-reproducible-build.ps1` builds the tracked files from two folders and compares the SHA-256 of
+  the two exes; CI runs it. With the flags, the two exes are identical; without them, they differ. The bundle is
+  rebuilt and recorded, because `global.json` and `Directory.Build.props` are bundle inputs.
+
 - The `InputService` unit tests send no real input. `InputService` has a second constructor that takes an
   `IKeyboardSimulator` and an `IMouseSimulator`. The unit tests pass Moq fakes that record the calls, and two
   new tests model a refused SendInput: the call throws and reports no result. Before, two unit tests clicked at

@@ -1,10 +1,10 @@
 {
   "bundle": "bundle/WindowsMcp.exe",
-  "bundleSha256": "81c71b384da23275d7038211e20bffab7244ac32bca2068804c06b5470268e2d",
-  "inputsSha256": "6654bce938099eb74273ee34828996c82781a4e8c2975cb5f7c129b963143f48",
+  "bundleSha256": "12235a4a8723e11295efc2a00d985c2d3dc3c2327067fb556ef00276d1fc70bc",
+  "inputsSha256": "23dd9d1b7b9e7432197f7834cfa14cf768fc37552f18c6b95d705c318bd199d1",
   "inputs": {
-    "Directory.Build.props": "20a6ebcde9c287656c67d56e2d016930e5a400634fb60cf498b14fe314da1d8d",
-    "global.json": "724d946fb2a7e4682cfc64eca47f208d33f9ae1de1a9894f9aa953e31dad192a",
+    "Directory.Build.props": "8e03f85109e6fa59e9b5fc8be1930238a53e5010390983216090562d5993e526",
+    "global.json": "cd36bf039b259618f9a272bbc70b5d0c6369848a0fbdda20aabe37d8db1a1aad",
     "src/WindowsMcp.Abstractions/IAudioService.cs": "6ccd612bcead69888ce32280a331fa00e786289b26e1c63d2718049589ea645d",
     "src/WindowsMcp.Abstractions/IAuthenticodeInspector.cs": "74337707971b88c8ff6b01abdf55d73cbee4d42ddc55efc5977e83dfd31d422a",
     "src/WindowsMcp.Abstractions/ICertStoreService.cs": "2df3517bea59199aa37473a11832fccb7644957caf102f12c43bb60efeee3681",
