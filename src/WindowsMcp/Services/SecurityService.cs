@@ -51,7 +51,7 @@ public sealed class SecurityService : ISecurityService
     // serializes them as "\/Date(ms)\/", which System.Text.Json cannot parse into DateTime?.
         // The `else{$null}` below is NOT redundant. A calculated property whose scriptblock emits
         // NOTHING serializes as an empty OBJECT {} - not null - and {} cannot convert to DateTime?,
-        // which fails the WHOLE DefenderStatusDto and blanks EVERY field. Found on a machine
+        // which fails the WHOLE DefenderStatusDto and blanks EVERY field. Found on EVO-X2
         // 2026-08-23: a machine that had never completed a full scan returned
         // "could not be converted ... Path: $.FullScanEndTime" and reported nothing, while
         // security_audit independently confirmed Defender was RUNNING. A tool that renders a parse
