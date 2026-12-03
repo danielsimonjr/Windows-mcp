@@ -4,7 +4,7 @@
     <!-- Single source of truth for the version the MCP server reports about itself.
          Keep in lockstep with .claude-plugin/plugin.json — VersionMatchesPluginManifest
          (ServerInfoTests) fails the build's test gate if these two ever drift. -->
-    <Version>0.7.8</Version>
+    <Version>0.7.9</Version>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
@@ -18,5 +18,7 @@
     <!-- Locked restore: packages.lock.json pins every resolved package (direct and transitive) with its content hash.
          CI and the reproducible-build check restore in locked mode, so a changed or substituted package fails the restore. -->
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <!-- The bundle is committed in the release commit, so a commit id embedded in the version can never equal a later build of that commit. -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
   </PropertyGroup>
 </Project>

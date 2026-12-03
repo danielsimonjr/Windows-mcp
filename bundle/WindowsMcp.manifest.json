@@ -1,9 +1,9 @@
 {
   "bundle": "bundle/WindowsMcp.exe",
-  "bundleSha256": "6b5f8cd7bde6236caa8c943cfefaa3780c932b45f1a92e82e913bfed1d87e11e",
-  "inputsSha256": "97e5b47ac9920aae31d29bc279c74e375ac3364e7028ffbb1d63ff962c199db8",
+  "bundleSha256": "7197d2867e9f987d496b99aee061f78c6749db9abbe6128018bdc74420daa346",
+  "inputsSha256": "eb637c3dfa70c34a4456b1444f1730a37e6a348a412abc9464559ddd3e11bd4d",
   "inputs": {
-    "Directory.Build.props": "38d757038631282a463fe8dbae76575e3a176fb03677d78be253be36009869cd",
+    "Directory.Build.props": "4872dc357f2c4c8a7c827ab142ac241d321f28aef8783e247f2b18988709fe77",
     "global.json": "cd36bf039b259618f9a272bbc70b5d0c6369848a0fbdda20aabe37d8db1a1aad",
     "src/WindowsMcp.Abstractions/IAudioService.cs": "6ccd612bcead69888ce32280a331fa00e786289b26e1c63d2718049589ea645d",
     "src/WindowsMcp.Abstractions/IAuthenticodeInspector.cs": "74337707971b88c8ff6b01abdf55d73cbee4d42ddc55efc5977e83dfd31d422a",
@@ -61,7 +61,7 @@
     "src/WindowsMcp.Abstractions/Models/WebDtos.cs": "a29df8242cb3852fe5fdcabeb02926e9f5017270abe7ea08f36749f1524c4660",
     "src/WindowsMcp.Abstractions/Models/WindowDtos.cs": "ad2c3fc0ed73dc49c2f3eee30e79f4c67035b0dd8548c3475096bda4ed313de5",
     "src/WindowsMcp.Abstractions/Models/WindowFocusResult.cs": "0676d8ee723286cb0978fa7147aa329d6c5a52de6620468b12f0dad17b1c9db5",
-    "src/WindowsMcp.Abstractions/WindowsMcp.Abstractions.csproj": "9ba119046667bb79b1135f3572f7e83b89cba701ab02d03b887ae9d9101c714c",
+    "src/WindowsMcp.Abstractions/WindowsMcp.Abstractions.csproj": "05f4dba64f4ff53727c804b90d4b523e962d7938bea0f2ecd6f92b10b3c85f24",
     "src/WindowsMcp/NativeMethods.txt": "ed7d9e99f87c78f9c60d3925f7005436f3e2209c384b3049211fd98349869ee2",
     "src/WindowsMcp/Program.cs": "7f2ad1ca33760999e3a66ceb63d21fee69b5ce0b9c66cd743c321252253c578a",
     "src/WindowsMcp/Services/AudioService.cs": "99506710fc58bfb1fdc5c771dcb917ff34fa148316e7ac66ba3d321c8319dfb8",
@@ -127,6 +127,7 @@
     "src/WindowsMcp/Tools/WatchTools.cs": "506e11dedf3a6fc49e8e9994abbcbc2795ef1a218a8e8e650a3ab3b95856c1db",
     "src/WindowsMcp/Tools/WebTools.cs": "f0e784539b4d138809dd8fbc5ca61ed571cbeaa53c49a51f8ce0fc6726913c66",
     "src/WindowsMcp/Tools/WindowTools.cs": "8c822e3a900ac45efaf3ec3f3b94a27e4b3247f96bb78a3a4481fe868e3e2dc1",
-    "src/WindowsMcp/WindowsMcp.csproj": "d38638b6fdbd1620ec229b571b7a2683d315f02e193a08e9331181662d21fe08"
+    "src/WindowsMcp/WindowsMcp.csproj": "88d89e2a2955c9a5f1ac38042798b15d33a4f01dbdc1ed43f027232563636731",
+    "src/WindowsMcp/packages.lock.json": "5f2a89d6420d137d58c497f517f6b61cb885a0f7168a5510bd6412d1cbc8b23a"
   }
 }

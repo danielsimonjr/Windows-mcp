@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+## [0.7.9] - 2026-12-03
+
 ### Changed
 
 - NuGet restores are locked. Every `PackageReference` has an exact version (before: 14 floating versions such as
@@ -7,6 +9,8 @@
   `packages.lock.json` (the app lock includes the `win-x64` publish runtime). CI and `scripts/check-reproducible-build.ps1`
   restore with locked mode, so a package that differs from the lock file fails the restore. The resolved versions
   did not change: the release exe hash is the same before and after.
+- The version string of the exe has no commit id (`IncludeSourceRevisionInInformationalVersion` is false). A rebuild of the
+  release commit now gives the committed bundle bytes.
 
 ### Security
 
