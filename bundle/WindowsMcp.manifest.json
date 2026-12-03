@@ -1,6 +1,6 @@
 {
   "bundle": "bundle/WindowsMcp.exe",
-  "bundleSha256": "7197d2867e9f987d496b99aee061f78c6749db9abbe6128018bdc74420daa346",
+  "bundleSha256": "e882f7ef7213f5a85f171f7bef77bfb34cddefb5716bdb62d4da4aeb047e8272",
   "inputsSha256": "eb637c3dfa70c34a4456b1444f1730a37e6a348a412abc9464559ddd3e11bd4d",
   "inputs": {
     "Directory.Build.props": "4872dc357f2c4c8a7c827ab142ac241d321f28aef8783e247f2b18988709fe77",
