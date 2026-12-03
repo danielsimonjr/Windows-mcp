@@ -14,7 +14,7 @@ param(
     [string]$Work = (Join-Path ([IO.Path]::GetTempPath()) ("repro-" + [guid]::NewGuid().ToString('N'))),
     [string[]]$PublishArgs = @(
         'src/WindowsMcp', '-c', 'Release', '-o', 'dist', '-r', 'win-x64', '--self-contained',
-        '-p:PublishSingleFile=true', '-p:EnableCompressionInSingleFile=true')
+        '-p:PublishSingleFile=true', '-p:EnableCompressionInSingleFile=true', '-p:RestoreLockedMode=true')
 )
 
 $ErrorActionPreference = 'Stop'

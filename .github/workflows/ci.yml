@@ -23,7 +23,8 @@ jobs:
           global-json-file: global.json
       # Build the solution explicitly (not the directory) so the Python `legacy/`
       # tree is never part of the build graph.
-      - run: dotnet restore Windows-mcp.sln
+      # Locked mode: the restore fails if a package differs from packages.lock.json.
+      - run: dotnet restore Windows-mcp.sln --locked-mode
       - run: dotnet build Windows-mcp.sln --no-restore -c Release
       # Exclude the UIAutomation category — those tests need an interactive desktop
       # (foreground app / screen capture) that a hosted runner's service session lacks.

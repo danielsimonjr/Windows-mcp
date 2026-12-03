@@ -45,6 +45,14 @@ dotnet publish src/WindowsMcp -c Release -o dist -r win-x64 --self-contained `
 # Prove it: pwsh -NoProfile -File scripts/check-reproducible-build.ps1
 ```
 
+**Update a NuGet package.** Restores are locked: the app and test projects have a `packages.lock.json`, and CI
+restores with `--locked-mode`. Use exact versions in `.csproj` files (no `*` or ranges).
+1. Edit the version in the `.csproj`.
+2. Run `dotnet restore Windows-mcp.sln --force-evaluate`. This rewrites the lock files.
+3. Commit the changed `packages.lock.json` files with the `.csproj` change.
+If you skip step 2, `dotnet restore --locked-mode` fails with NU1004.
+
+
 - **`[Trait("Category","UIAutomation")]` tests need an interactive desktop** with the target
   app (Notepad fixture) in the **foreground**; they fail under headless/background runs and on
   Win11's modern Notepad (documented in `NotepadFixture.cs`). Exclude them when running headless.

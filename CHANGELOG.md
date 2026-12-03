@@ -1,5 +1,13 @@
 ## [Unreleased]
 
+### Changed
+
+- NuGet restores are locked. Every `PackageReference` has an exact version (before: 14 floating versions such as
+  `9.*`). `Directory.Build.props` sets `RestorePackagesWithLockFile`, and the app and test projects have a committed
+  `packages.lock.json` (the app lock includes the `win-x64` publish runtime). CI and `scripts/check-reproducible-build.ps1`
+  restore with locked mode, so a package that differs from the lock file fails the restore. The resolved versions
+  did not change: the release exe hash is the same before and after.
+
 ### Security
 
 - `tools/create-dependency-graph` resolves `tar` 8.1.0. Before, the dev dependency `@yao-pkg/pkg` pulled in `tar` 7.5.22,
