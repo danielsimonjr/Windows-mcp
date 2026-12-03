@@ -1,5 +1,7 @@
 ## [Unreleased]
 
+## [0.7.8] - 2026-12-03
+
 ### Changed
 
 - The release build is reproducible. `Directory.Build.props` sets `ContinuousIntegrationBuild` and a `PathMap`
