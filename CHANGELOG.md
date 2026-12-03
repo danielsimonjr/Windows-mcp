@@ -1,5 +1,12 @@
 ## [Unreleased]
 
+### Security
+
+- `tools/create-dependency-graph` resolves `tar` 8.1.0. Before, the dev dependency `@yao-pkg/pkg` pulled in `tar` 7.5.22,
+  which has 17 open Dependabot advisories. No `@yao-pkg/pkg` release depends on `tar` 8, so `package.json` has an
+  `overrides` entry (`tar` `^8.0.2`). `npm audit` reports 0 vulnerabilities (before: 1 high). `tar` 8 needs Node 22 or
+  newer; the `pkg` build already targets Node 22. The tool builds and runs as before. No product code changed.
+
 ### Changed
 
 - Remove machine and session names from comments, test fixtures, the security baseline sample and
