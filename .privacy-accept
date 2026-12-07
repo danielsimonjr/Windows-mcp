@@ -1,0 +1,1 @@
+unscanned bundle/WindowsMcp.exe The release exe is built by dotnet publish from the tracked sources; bundle/WindowsMcp.manifest.json records its hash and inputs, and CI checks it.

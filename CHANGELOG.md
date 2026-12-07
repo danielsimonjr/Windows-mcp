@@ -1,8 +1,14 @@
 ## [Unreleased]
 
+## [0.7.10] - 2026-12-07
+
 ### Fixed
 
 - `.claude/agents/security-reviewer.md` described the old Python server (`main.py`, PyAutoGUI, `subprocess.run`) and had no frontmatter, so Claude Code could not load it as an agent. It now has a name, a description and read-only tools, and it reviews the C# tool, service and policy files.
+
+### Changed
+
+- `.claude/settings.local.json` is no longer tracked. It holds personal permission rules for one machine, and `.claude/` is already gitignored.
 
 ## [0.7.9] - 2026-12-03
 
