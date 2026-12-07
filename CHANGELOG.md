@@ -1,5 +1,9 @@
 ## [Unreleased]
 
+### Fixed
+
+- `.claude/agents/security-reviewer.md` described the old Python server (`main.py`, PyAutoGUI, `subprocess.run`) and had no frontmatter, so Claude Code could not load it as an agent. It now has a name, a description and read-only tools, and it reviews the C# tool, service and policy files.
+
 ## [0.7.9] - 2026-12-03
 
 ### Changed
