@@ -1,51 +1,44 @@
-# DeepThinking MCP Tools
+# create-dependency-graph
 
-This directory contains utility scripts for maintaining the DeepThinking MCP codebase.
+Node dev utility. It scans a project and writes dependency documentation:
 
-## Available Tools
+- `docs/architecture/DEPENDENCY_GRAPH.md` (human-readable)
+- `docs/architecture/dependency-graph.json` (machine-readable)
+- `docs/architecture/dependency-graph.yaml` (compact)
 
-### create-dependency-graph.ts
+It understands TypeScript and C# code bases. Language detection is automatic; force a mode with
+`--lang`.
 
-Scans the codebase and generates comprehensive dependency documentation.
+## Run it
 
-**Usage:**
+From the repository root:
 
 ```bash
-# Run via npm script (recommended)
-npm run docs:deps
-
-# Or run directly with tsx
-npx tsx tools/create-dependency-graph.ts
+npx tsx tools/create-dependency-graph/create-dependency-graph.ts --lang=csharp
 ```
 
-**Output:**
+Or build once and run the compiled output:
 
-- `docs/architecture/DEPENDENCY_GRAPH.md` - Markdown documentation
-- `docs/architecture/dependency-graph.json` - JSON data structure
+```bash
+cd tools/create-dependency-graph
+npm install
+npm run build:ts               # tsc -> dist/
+npm start                      # node dist/create-dependency-graph.js
+npm run build:exe              # also builds create-dependency-graph.exe (pkg, node22-win-x64)
+```
 
-**Features:**
+## Options
 
-- Scans all TypeScript files in `src/`
-- Parses imports and exports
-- Categorizes files into logical modules
-- Detects circular dependencies
-- Generates statistics (file count, export count, etc.)
-- Produces both human-readable Markdown and machine-readable JSON
-- Fully typed TypeScript for type safety
+| Option | Meaning |
+|---|---|
+| `--root=<path>` or a positional path | Project root (default: current directory) |
+| `--lang=auto\|typescript\|csharp` | Language mode (default: `auto`) |
+| `--include-tests` / `-t` | Include test files (TypeScript only) |
+| `--help` / `-h` | Show usage |
 
-**Generated Documentation Includes:**
+## Notes
 
-- External dependencies (npm packages)
-- Node.js built-in dependencies
-- Internal dependencies (relative imports)
-- Exported classes, interfaces, functions, constants
-- Circular dependency analysis
-- Visual dependency graph (Mermaid diagram)
-- Summary statistics
-
-## Adding New Tools
-
-1. Create a new `.ts` file in this directory
-2. Add a corresponding npm script in `package.json`
-3. Document the tool in this README
-4. Run typecheck before committing: `npm run typecheck`
+- The committed reports in `docs/architecture/` are regenerated with `repo-tools map` (2.8.0 or
+  newer). Use this tool for ad-hoc graphs; `repo-tools map` writes the committed set.
+- Dependabot covers this directory's npm dependencies (entry `/tools/create-dependency-graph`
+  in `.github/dependabot.yml`).

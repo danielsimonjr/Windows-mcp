@@ -1,3 +1,5 @@
+> Archived 2026-12-28: completed (evidence: 607e40a — release 0.6.0, process lineage/orphans/kill-tree shipped).
+
 # Process tool: lineage, orphans, root-grouping, and fleet-aware kill — Design
 
 ## Goal

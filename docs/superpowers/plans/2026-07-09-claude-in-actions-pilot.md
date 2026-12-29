@@ -29,7 +29,7 @@ Implementation of Tasks 4–6 cannot run until these exist. Tasks 1–3 (guard s
 **Files:**
 - Create: `docs/superpowers/plans/claude-bot-setup-checklist.md` (a living checklist Daniel ticks off)
 
-- [ ] **Step 1: Write the setup checklist**
+- [x] ~~**Step 1: Write the setup checklist**~~ (done, f9b19b3 / #20 — the checklist file exists)
 
 Create `docs/superpowers/plans/claude-bot-setup-checklist.md`:
 
@@ -50,7 +50,7 @@ Create `docs/superpowers/plans/claude-bot-setup-checklist.md`:
 - [ ] Confirm `claude-bot` is NOT listed under Settings → Branches → branch protection "Allow specified actors to bypass".
 ```
 
-- [ ] **Step 2: Commit**
+- [x] ~~**Step 2: Commit**~~ (done, f9b19b3 / #20)
 
 ```bash
 git add docs/superpowers/plans/claude-bot-setup-checklist.md
@@ -59,7 +59,7 @@ git commit -m "docs: add claude-bot provisioning checklist (Phase 2 pilot prereq
 
 ---
 
-## Task 1: Guard policy script + unit tests (the TDD core)
+## ~~Task 1: Guard policy script + unit tests (the TDD core)~~ (done, f9b19b3 / #20)
 
 The one genuinely unit-testable unit: a pure function mapping (changed files, added-line count) → allow/block + reasons. No GitHub, no network.
 
@@ -70,7 +70,7 @@ The one genuinely unit-testable unit: a pure function mapping (changed files, ad
 **Interfaces:**
 - Produces: `claude-guard.sh <changed-files-file> <added-lines>` → exit 0 = ALLOW, exit 1 = BLOCK (reasons on stdout). Reads overrides from env: `ALLOWLIST_REGEX`, `CAPABILITY_REGEX`, `MAX_FILES`, `MAX_LINES`.
 
-- [ ] **Step 1: Write the failing test harness**
+- [x] ~~**Step 1: Write the failing test harness**~~ (done, f9b19b3 / #20 — `.github/scripts/claude-guard.test.sh`)
 
 Create `.github/scripts/claude-guard.test.sh`:
 
@@ -104,12 +104,12 @@ echo "---"; echo "pass=$pass fail=$fail"
 [ "$fail" -eq 0 ]
 ```
 
-- [ ] **Step 2: Run it to confirm RED**
+- [x] ~~**Step 2: Run it to confirm RED**~~ (done, f9b19b3 / #20)
 
 Run: `bash .github/scripts/claude-guard.test.sh`
 Expected: every case errors (guard script missing) → `pass=0 fail=12`, non-zero exit.
 
-- [ ] **Step 3: Write the guard script**
+- [x] ~~**Step 3: Write the guard script**~~ (done, f9b19b3 / #20 — `.github/scripts/claude-guard.sh`)
 
 Create `.github/scripts/claude-guard.sh`:
 
@@ -154,12 +154,12 @@ fi
 exit "$verdict"
 ```
 
-- [ ] **Step 4: Run tests to confirm GREEN**
+- [x] ~~**Step 4: Run tests to confirm GREEN**~~ (done, f9b19b3 / #20)
 
 Run: `chmod +x .github/scripts/claude-guard.sh .github/scripts/claude-guard.test.sh && bash .github/scripts/claude-guard.test.sh`
 Expected: `pass=12 fail=0`, exit 0.
 
-- [ ] **Step 5: Commit**
+- [x] ~~**Step 5: Commit**~~ (done, f9b19b3 / #20)
 
 ```bash
 git add .github/scripts/claude-guard.sh .github/scripts/claude-guard.test.sh
@@ -168,7 +168,7 @@ git commit -m "feat(ci): add claude-guard policy script + unit tests"
 
 ---
 
-## Task 2: Guard workflow — agent-immutable check-run via workflow_run
+## ~~Task 2: Guard workflow — agent-immutable check-run via workflow_run~~ (done, f9b19b3 / #20)
 
 Runs from `main`'s copy (so a PR can't weaken it), resolves the PR behind the CI run, and only acts on `claude-bot`-authored PRs.
 
@@ -180,7 +180,7 @@ Runs from `main`'s copy (so a PR can't weaken it), resolves the PR behind the CI
 - Consumes: `.github/scripts/claude-guard.sh` (Task 1).
 - Produces: a check-run named `claude-guard` on the PR head SHA (success/failure), plus a PR comment on block.
 
-- [ ] **Step 1: Record the bot login**
+- [x] ~~**Step 1: Record the bot login**~~ (done, f9b19b3 / #20 — `.github/claude-guard.env`)
 
 Create `.github/claude-guard.env`:
 
@@ -190,7 +190,7 @@ CLAUDE_BOT_LOGIN=claude-bot[bot]
 
 (Confirm the exact slug per Task 0; edit if the App's login differs.)
 
-- [ ] **Step 2: Write the guard workflow**
+- [x] ~~**Step 2: Write the guard workflow**~~ (done, f9b19b3 / #20 — `.github/workflows/claude-guard.yml`)
 
 Create `.github/workflows/claude-guard.yml`. Resolve the checkout SHA first:
 `gh api repos/actions/checkout/git/refs/tags/v5 --jq '.object.sha'` and paste it below.
@@ -269,12 +269,12 @@ jobs:
             --body $'🚫 **claude-guard blocked this PR.**\n\n```\n${{ steps.guard.outputs.summary }}\n```\n\nA maintainer must review; the bot may not merge changes outside its allowlist or into high-risk sources.'
 ```
 
-- [ ] **Step 3: Verify the guard workflow parses**
+- [x] ~~**Step 3: Verify the guard workflow parses**~~ (done, verified 2026-12-28 — `Claude Guard` is listed active in `gh workflow list`)
 
 Run: `gh workflow list --repo danielsimonjr/Windows-mcp` after merge, or lint locally with `npx @action-validator/cli .github/workflows/claude-guard.yml` (install on demand).
 Expected: workflow is listed / validates with no schema errors.
 
-- [ ] **Step 4: Commit**
+- [x] ~~**Step 4: Commit**~~ (done, f9b19b3 / #20)
 
 ```bash
 git add .github/workflows/claude-guard.yml .github/claude-guard.env
@@ -290,7 +290,7 @@ Belt to the guard's suspenders: CODEOWNERS forces human review on protected path
 **Files:**
 - Create: `.github/CODEOWNERS`
 
-- [ ] **Step 1: Write CODEOWNERS**
+- [x] ~~**Step 1: Write CODEOWNERS**~~ (done, f9b19b3 / #20 — `.github/CODEOWNERS`)
 
 Create `.github/CODEOWNERS`:
 
@@ -308,14 +308,14 @@ Create `.github/CODEOWNERS`:
 /bundle/                  @danielsimonjr
 ```
 
-- [ ] **Step 2: Commit**
+- [x] ~~**Step 2: Commit**~~ (done, f9b19b3 / #20)
 
 ```bash
 git add .github/CODEOWNERS
 git commit -m "chore(ci): CODEOWNERS routes high-risk paths to maintainer review"
 ```
 
-- [ ] **Step 3: Add claude-guard to required checks (after Task 2 has run once so the check exists)**
+- [ ] **Step 3: Add claude-guard to required checks (after Task 2 has run once so the check exists)** — still open: `main` requires only `test` today (verified 2026-12-28)
 
 Run:
 ```bash
@@ -337,11 +337,11 @@ Note: `required_approving_review_count:0` keeps the user's own non-Claude PRs fr
 - Consumes: secrets `ANTHROPIC_API_KEY`, `CLAUDE_BOT_APP_ID`, `CLAUDE_BOT_APP_PRIVATE_KEY`; the guard (Task 2) validates its output.
 - Produces: a PR on branch `claude/maint-docs-<run_id>`, labelled `claude-maintenance`.
 
-- [ ] **Step 1: Resolve the action SHA**
+- [x] ~~**Step 1: Resolve the action SHA**~~ (done — both actions are SHA-pinned in `.github/workflows/claude-maintenance.yml`)
 
 Run: `gh api repos/anthropics/claude-code-action/git/refs/tags/v1 --jq '.object.sha'` (deref if annotated: `gh api repos/anthropics/claude-code-action/git/tags/<sha> --jq '.object.sha'`). Also resolve `create-github-app-token@v1`: `gh api repos/actions/create-github-app-token/git/refs/tags/v1 --jq '.object.sha'`. Paste both below.
 
-- [ ] **Step 2: Write the workflow**
+- [x] ~~**Step 2: Write the workflow**~~ (done, 6c8ad2b / #29 — `.github/workflows/claude-maintenance.yml`)
 
 Create `.github/workflows/claude-maintenance.yml` (replace `<ACTION_SHA>` and `<APP_TOKEN_SHA>` with the resolved SHAs from Step 1):
 
@@ -427,14 +427,14 @@ jobs:
           fi
 ```
 
-- [ ] **Step 3: Commit**
+- [x] ~~**Step 3: Commit**~~ (done, 6c8ad2b / #29)
 
 ```bash
 git add .github/workflows/claude-maintenance.yml
 git commit -m "feat(ci): add human-gated doc-drift maintenance workflow"
 ```
 
-- [ ] **Step 4: Integration test (after prereqs exist)**
+- [ ] **Step 4: Integration test (after prereqs exist)** — still open: no runs exist for this workflow (checked 2026-12-28); blocked on Task 0 secrets
 
 Run: `gh workflow run "Claude Maintenance (doc-drift)" --repo danielsimonjr/Windows-mcp`
 Then watch: `gh run watch --repo danielsimonjr/Windows-mcp` and `gh pr list --label claude-maintenance`.
@@ -447,7 +447,7 @@ Expected: either a doc-only PR authored by `claude-bot` on `claude/maint-docs-<r
 **Files:**
 - Create: `.github/workflows/claude-digest.yml`
 
-- [ ] **Step 1: Write the digest workflow**
+- [x] ~~**Step 1: Write the digest workflow**~~ (done, 6c8ad2b / #29 — `.github/workflows/claude-digest.yml`)
 
 Create `.github/workflows/claude-digest.yml`:
 
@@ -483,14 +483,14 @@ jobs:
           echo "$msg" >> "$GITHUB_STEP_SUMMARY"
 ```
 
-- [ ] **Step 2: Commit**
+- [x] ~~**Step 2: Commit**~~ (done, 6c8ad2b / #29)
 
 ```bash
 git add .github/workflows/claude-digest.yml
 git commit -m "feat(ci): weekly claude-bot Telegram digest"
 ```
 
-- [ ] **Step 3: Verify (after prereqs)**
+- [ ] **Step 3: Verify (after prereqs)** — partially verified: scheduled runs are green since 2026-12-14 (checked 2026-12-28); Telegram delivery is unconfirmed
 
 Run: `gh workflow run "Claude Digest" --repo danielsimonjr/Windows-mcp`
 Expected: a Telegram message arrives; the run summary shows the same text.

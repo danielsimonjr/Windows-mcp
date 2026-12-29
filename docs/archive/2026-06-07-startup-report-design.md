@@ -1,3 +1,5 @@
+> Archived 2026-12-28: completed (evidence: ecafe9d — release v0.3.0, `startup_report` shipped).
+
 # startup_report — design & implementation plan
 
 ## Goal

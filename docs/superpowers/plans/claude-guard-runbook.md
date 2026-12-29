@@ -6,10 +6,12 @@ CI workflow completes on a PR. So it must run once before it can be added as a r
 ## Step 1 — let claude-guard run once
 After this branch merges to `main`, open any throwaway PR (or wait for the next PR). Confirm a
 `claude-guard` check-run appears on it (it will be `success`/"not applicable" for non-claude PRs).
+Status: done — runs exist on `main` (latest success 2026-12-07; verified 2026-12-28).
 
 ## Step 2 — make claude-guard a required check (Dependabot-safe)
 Non-claude PRs (including Dependabot) receive an automatic `claude-guard = success`, so requiring it
 does NOT break Dependabot auto-merge.
+Status: open — `main` requires only `test` today (verified 2026-12-28).
 
 ```bash
 gh api -X PUT repos/danielsimonjr/Windows-mcp/branches/main/protection --input - <<'JSON'

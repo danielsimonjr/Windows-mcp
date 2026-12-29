@@ -1,3 +1,5 @@
+> Archived 2026-12-28: completed (evidence: c5c2a9a — release v0.2.0, Python sources retired to `legacy/`).
+
 # Windows-mcp Python → C# Conversion — Design Spec
 
 **Date:** 2026-05-24

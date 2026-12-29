@@ -28,7 +28,8 @@ MCP protocol  →  Tool classes  →  Service abstractions  →  Service impleme
 - Tools are **source-generated/discovered** via `.WithToolsFromAssembly()` — you do **not**
   register tool classes manually, only the services they inject.
 - Detailed, current design docs live in `docs/architecture/` (ARCHITECTURE / OVERVIEW /
-  COMPONENTS / DATAFLOW). Feature specs live in `docs/superpowers/specs/`.
+  COMPONENTS / DATAFLOW). Open design specs live in `docs/superpowers/specs/`; completed plans
+  and specs are in `docs/archive/`. Index: `docs/README.md`.
 
 ## Build / run / test
 

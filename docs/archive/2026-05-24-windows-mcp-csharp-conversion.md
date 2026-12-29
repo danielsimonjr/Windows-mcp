@@ -1,3 +1,5 @@
+> Archived 2026-12-28: completed (evidence: c5c2a9a — release v0.2.0, Python sources retired to `legacy/`).
+
 # Windows-mcp Python → C# Conversion Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
@@ -8,7 +10,7 @@
 
 **Tech Stack:** .NET 9, C# 13, ModelContextProtocol NuGet, FlaUI.UIA3, H.InputSimulator, SkiaSharp, Microsoft.Windows.CsWin32 (source-generated P/Invoke), Microsoft.Win32.TaskScheduler, ReverseMarkdown, xUnit + FluentAssertions + Moq.
 
-**Reference spec:** `docs/superpowers/specs/2026-05-24-windows-mcp-csharp-conversion-design.md` — every implementer subagent should be given this spec as context.
+**Reference spec:** `docs/archive/2026-05-24-windows-mcp-csharp-conversion-design.md` — every implementer subagent should be given this spec as context.
 
 **Commit message convention:** Each task ends with one atomic commit. Subject: imperative (`feat: …`, `test: …`, `chore: …`). Body trailer:
 ```
@@ -3175,7 +3177,7 @@ dotnet test                                # full suite (~200 tests)
 dotnet build
 ```
 
-See `docs/superpowers/specs/2026-05-24-windows-mcp-csharp-conversion-design.md`
+See `docs/archive/2026-05-24-windows-mcp-csharp-conversion-design.md`
 for the architecture spec.
 
 ## License

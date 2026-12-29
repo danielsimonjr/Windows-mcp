@@ -4,9 +4,11 @@
 the completed deterministic CI/Dependabot/auto-merge layer, piloted on this repo (Windows-mcp),
 starting with a safe, human-gated documentation-drift bot.
 
-**Status:** Design approved (Daniel, 2026-07-09) after two adversarial review rounds — an internal
-Claude-opus pass and an independent cross-model pass (Gemini 2.5 Pro + OpenAI o3). Implementation
-is blocked on credential provisioning that only Daniel can perform (see Prerequisites).
+**Status:** Design approved (2026-07-09) after two adversarial review rounds — an internal
+Claude-opus pass and an independent cross-model pass (Gemini 2.5 Pro + OpenAI o3).
+**Update 2026-12-28:** the guard foundation, CODEOWNERS, maintenance and digest workflows shipped
+(PR #20, PR #29). Pilot validation (Tasks 4–6 runs) stays blocked on credential provisioning —
+see `docs/superpowers/plans/claude-bot-setup-checklist.md`.
 
 ## Context
 

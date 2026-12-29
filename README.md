@@ -141,17 +141,17 @@ for the `dist/` folder.
 
 ```powershell
 dotnet build                                       # incremental
-dotnet test --filter "Category=Unit"               # fast loop (29 tests, ~1s)
+dotnet test --filter "Category=Unit"               # fast loop (335 tests, ~1s)
 dotnet test --filter "Category=Integration"        # exercises real Windows APIs
 dotnet test --filter "Protocol=Mcp20"              # MCP 2.0 conformance smoke suite
 dotnet test --filter "Category=UIAutomation"       # launches Notepad fixture
 dotnet test                                        # full suite
 ```
 
-See `docs/superpowers/specs/2026-05-24-windows-mcp-csharp-conversion-design.md`
-for the architecture spec and
-`docs/superpowers/plans/2026-05-24-windows-mcp-csharp-conversion.md` for the
-22-task implementation plan that produced this version.
+See `docs/archive/2026-05-24-windows-mcp-csharp-conversion-design.md` (the architecture spec) and
+`docs/archive/2026-05-24-windows-mcp-csharp-conversion.md` (the 22-task implementation plan that
+produced this version) — both archived now that the conversion shipped. Current design docs live
+in `docs/architecture/`; `docs/README.md` indexes every doc.
 
 ## License
 

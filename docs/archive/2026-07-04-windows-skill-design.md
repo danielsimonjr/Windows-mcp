@@ -1,3 +1,5 @@
+> Archived 2026-12-28: completed (evidence: db978af — release 0.5.0, `skills/windows/` shipped).
+
 # `windows` Skill — Design
 
 ## Goal
