@@ -1,3 +1,5 @@
+> Archived 2026-12-28: completed (evidence: 607e40a — release 0.6.0, process lineage/orphans/kill-tree shipped).
+
 # Process lineage / orphans / root-grouping / fleet-aware kill — Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development to
